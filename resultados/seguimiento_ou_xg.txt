@@ -1,7 +1,7 @@
 Variante congelada O/U xG  (alpha=0.0, w_motor=0.2, congelada 2026-11-04)
-Partidos evaluados desde 2026-11-04: 500
-log-loss  mezcla 0.6675   apertura 0.6666   motor_xg solo 0.6760
-diferencia mezcla - apertura +0.0009  IC95 [-0.0003, +0.0016]
-diagnostico: pendiente del movimiento de linea hacia la mezcla +0.17 (correlacion +0.060, n=500)
+Partidos evaluados desde 2026-11-04: 509
+log-loss  mezcla 0.6674   apertura 0.6664   motor_xg solo 0.6761
+diferencia mezcla - apertura +0.0010  IC95 [-0.0002, +0.0016]
+diagnostico: pendiente del movimiento de linea hacia la mezcla +0.13 (correlacion +0.047, n=509)
 apuestas hipoteticas (valor > 0 %): 5, demasiado pocas
-ESTADO: EN ESPERA (fase 1): faltan 500 partidos para decidir
+ESTADO: EN ESPERA (fase 1): faltan 491 partidos para decidir
