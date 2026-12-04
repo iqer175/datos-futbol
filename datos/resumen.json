@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-02T01:51:10+00:00",
-  "partidos_totales": 37816,
+  "actualizado": "2026-12-04T06:42:25+00:00",
+  "partidos_totales": 37855,
   "equipos_activos": 383,
   "temporadas_descargadas": 6,
-  "ultimo_partido": "2026-11-30",
+  "ultimo_partido": "2026-12-02",
   "cobertura": {
     "2. Bundesliga": {
       "partidos": 1647,
@@ -26,20 +26,20 @@
       "ultimo": "2026-11-29"
     },
     "LaLiga": {
-      "partidos": 2039,
-      "ultimo": "2026-11-30"
+      "partidos": 2041,
+      "ultimo": "2026-12-02"
     },
     "LaLiga Hypermotion": {
       "partidos": 2483,
       "ultimo": "2026-11-30"
     },
     "League One": {
-      "partidos": 2951,
-      "ultimo": "2026-11-28"
+      "partidos": 2963,
+      "ultimo": "2026-12-01"
     },
     "League Two": {
-      "partidos": 2960,
-      "ultimo": "2026-11-28"
+      "partidos": 2971,
+      "ultimo": "2026-12-01"
     },
     "Liga Portugal": {
       "partidos": 1637,
@@ -54,16 +54,16 @@
       "ultimo": "2026-11-23"
     },
     "Premier League": {
-      "partidos": 2020,
-      "ultimo": "2026-11-29"
+      "partidos": 2029,
+      "ultimo": "2026-12-02"
     },
     "Primera Division": {
-      "partidos": 3335,
+      "partidos": 3334,
       "ultimo": "2026-11-29"
     },
     "Scottish Premiership": {
-      "partidos": 1229,
-      "ultimo": "2026-11-29"
+      "partidos": 1235,
+      "ultimo": "2026-12-02"
     },
     "Serie A": {
       "partidos": 2030,
