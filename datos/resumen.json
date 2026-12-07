@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-04T06:42:25+00:00",
-  "partidos_totales": 37855,
+  "actualizado": "2026-12-07T18:55:43+00:00",
+  "partidos_totales": 37845,
   "equipos_activos": 383,
   "temporadas_descargadas": 6,
-  "ultimo_partido": "2026-12-02",
+  "ultimo_partido": "2026-12-03",
   "cobertura": {
     "2. Bundesliga": {
       "partidos": 1647,
@@ -54,11 +54,11 @@
       "ultimo": "2026-11-23"
     },
     "Premier League": {
-      "partidos": 2029,
-      "ultimo": "2026-12-02"
+      "partidos": 2030,
+      "ultimo": "2026-12-03"
     },
     "Primera Division": {
-      "partidos": 3334,
+      "partidos": 3323,
       "ultimo": "2026-11-29"
     },
     "Scottish Premiership": {
