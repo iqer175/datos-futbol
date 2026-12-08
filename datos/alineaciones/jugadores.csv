@@ -113651,3 +113651,451 @@ espn_id,equipo_id,equipo,lado,jugador_id,jugador,posicion,titular,entro,salio,go
 401937487,5,Boca Juniors,away,335580,Leandro Brey,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Primera Division,2026-12-07,0
 401937487,5,Boca Juniors,away,202025,Carlos Palacios,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Primera Division,2026-12-07,0
 401937487,5,Boca Juniors,away,256199,Tomás Belmonte,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Primera Division,2026-12-07,0
+401882778,243,Sevilla,home,159135,Odisseas Vlachodimos,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,LaLiga,2026-12-07,90
+401882778,243,Sevilla,home,334163,Enrique Salas,CD-L,True,False,False,0.0,1.0,1.0,0.0,0.0,0.0,0.0,,1.0,LaLiga,2026-12-07,90
+401882778,243,Sevilla,home,332246,Andrés Castrín,CD-R,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,1.0,LaLiga,2026-12-07,90
+401882778,243,Sevilla,home,222037,Gabriel Suazo,LB,True,False,False,1.0,0.0,1.0,1.0,0.0,0.0,1.0,,1.0,LaLiga,2026-12-07,90
+401882778,243,Sevilla,home,279738,Juan Iglesias,RB,True,False,True,0.0,1.0,1.0,0.0,0.0,0.0,1.0,,1.0,LaLiga,2026-12-07,84
+401882778,243,Sevilla,home,277307,Youssouf Fofana,AM,True,False,False,1.0,0.0,2.0,1.0,0.0,0.0,2.0,,1.0,LaLiga,2026-12-07,90
+401882778,243,Sevilla,home,282289,Lucien Agoumé,LM,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,1.0,LaLiga,2026-12-07,74
+401882778,243,Sevilla,home,258923,Giorgi Kochorashvili,RM,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,1.0,LaLiga,2026-12-07,90
+401882778,243,Sevilla,home,323033,Lucas Stassin,F,True,False,True,0.0,1.0,2.0,0.0,0.0,0.0,1.0,,1.0,LaLiga,2026-12-07,65
+401882778,243,Sevilla,home,288900,Felix Correia,AM-L,True,False,True,0.0,1.0,2.0,2.0,0.0,0.0,2.0,,1.0,LaLiga,2026-12-07,65
+401882778,243,Sevilla,home,259513,Rubén Vargas,AM-R,True,False,True,2.0,0.0,3.0,2.0,1.0,0.0,3.0,,1.0,LaLiga,2026-12-07,74
+401882778,243,Sevilla,home,422137,Nico Guillén,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga,2026-12-07,0
+401882778,243,Sevilla,home,362874,Fran González,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,LaLiga,2026-12-07,0
+401882778,243,Sevilla,home,356228,Manu Bueno,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga,2026-12-07,0
+401882778,243,Sevilla,home,387493,Julio Díaz,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga,2026-12-07,0
+401882778,243,Sevilla,home,347359,Peque,SUB,False,True,False,1.0,0.0,1.0,1.0,0.0,0.0,0.0,,0.0,LaLiga,2026-12-07,16
+401882778,243,Sevilla,home,215386,Fábio Cardoso,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga,2026-12-07,0
+401882778,243,Sevilla,home,322993,Robbie Ure,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,0.0,LaLiga,2026-12-07,16
+401882778,243,Sevilla,home,254270,Chidera Ejuke,SUB,False,True,False,0.0,2.0,2.0,1.0,0.0,0.0,0.0,,0.0,LaLiga,2026-12-07,25
+401882778,243,Sevilla,home,5334099,Marc Scuri Martí,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga,2026-12-07,0
+401882778,243,Sevilla,home,365821,Isaac Romero,SUB,False,True,False,1.0,0.0,1.0,1.0,0.0,0.0,2.0,,0.0,LaLiga,2026-12-07,25
+401882778,243,Sevilla,home,304213,Arouna Sangante,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,0.0,LaLiga,2026-12-07,6
+401882778,243,Sevilla,home,5335050,Adrián Francisco Pérez Monreal,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga,2026-12-07,0
+401882778,99,Málaga,away,240624,Alfonso Herrero,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,6.0,LaLiga,2026-12-07,90
+401882778,99,Málaga,away,350947,Diego Murillo,CD,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,6.0,LaLiga,2026-12-07,90
+401882778,99,Málaga,away,319783,Ángel Recio,CD-L,True,False,True,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,3.0,LaLiga,2026-12-07,56
+401882778,99,Málaga,away,331785,Carlos Puga,CD-R,True,False,True,0.0,0.0,0.0,0.0,1.0,0.0,0.0,,4.0,LaLiga,2026-12-07,80
+401882778,99,Málaga,away,271151,Pablo Martínez,CM-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,6.0,LaLiga,2026-12-07,90
+401882778,99,Málaga,away,274971,Jens Cajuste,CM-R,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,4.0,LaLiga,2026-12-07,70
+401882778,99,Málaga,away,371564,Izan Merino,AM,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,4.0,LaLiga,2026-12-07,70
+401882778,99,Málaga,away,180444,Joaquín Muñoz,LM,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,3.0,LaLiga,2026-12-07,56
+401882778,99,Málaga,away,297828,David Larrubia,RM,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,1.0,,6.0,LaLiga,2026-12-07,90
+401882778,99,Málaga,away,373542,Adrián Niño,CF-L,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,6.0,LaLiga,2026-12-07,90
+401882778,99,Málaga,away,388602,Chupete,CF-R,True,False,False,0.0,0.0,4.0,1.0,0.0,0.0,2.0,,6.0,LaLiga,2026-12-07,90
+401882778,99,Málaga,away,184488,José Salinas,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,3.0,LaLiga,2026-12-07,34
+401882778,99,Málaga,away,292225,Ramón Enríquez,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,3.0,LaLiga,2026-12-07,34
+401882778,99,Málaga,away,357858,Rafa Rodríguez,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga,2026-12-07,0
+401882778,99,Málaga,away,355503,Carlos López,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,LaLiga,2026-12-07,0
+401882778,99,Málaga,away,145565,Juan Cruz,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,2.0,LaLiga,2026-12-07,20
+401882778,99,Málaga,away,262061,Juan Berrocal,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,LaLiga,2026-12-07,10
+401882778,99,Málaga,away,375796,Óscar González,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga,2026-12-07,0
+401882778,99,Málaga,away,331533,Daniel Lorenzo,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,LaLiga,2026-12-07,20
+401882778,99,Málaga,away,261199,Fernando Calero,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga,2026-12-07,0
+401882778,99,Málaga,away,192430,Einar Galilea,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga,2026-12-07,0
+401882778,99,Málaga,away,270610,Eneko Jauregui,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga,2026-12-07,0
+401882778,99,Málaga,away,3110513,Juani,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga,2026-12-07,0
+401883098,8447,Córdoba,home,24278,Iker Álvarez,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0,LaLiga Hypermotion,2026-12-07,90
+401883098,8447,Córdoba,home,240592,Rubén González,CD-L,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,1.0,LaLiga Hypermotion,2026-12-07,84
+401883098,8447,Córdoba,home,347358,Juan Gutiérrez,CD-R,True,False,False,0.0,0.0,1.0,1.0,0.0,0.0,1.0,,1.0,LaLiga Hypermotion,2026-12-07,90
+401883098,8447,Córdoba,home,264083,Carlos Albarrán,LB,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,3.0,,1.0,LaLiga Hypermotion,2026-12-07,90
+401883098,8447,Córdoba,home,381110,Daniel Budesca,RB,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,LaLiga Hypermotion,2026-12-07,90
+401883098,8447,Córdoba,home,108464,Isma Ruiz,CM,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,1.0,,1.0,LaLiga Hypermotion,2026-12-07,90
+401883098,8447,Córdoba,home,415364,Eder García,LM,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,4.0,,1.0,LaLiga Hypermotion,2026-12-07,74
+401883098,8447,Córdoba,home,395130,Adnane Ghailan,RM,True,False,True,0.0,0.0,2.0,0.0,0.0,0.0,4.0,,1.0,LaLiga Hypermotion,2026-12-07,84
+401883098,8447,Córdoba,home,331812,Percan,F,True,False,True,2.0,0.0,5.0,2.0,0.0,0.0,0.0,,1.0,LaLiga Hypermotion,2026-12-07,73
+401883098,8447,Córdoba,home,303809,Diego Bri,LF,True,False,True,0.0,1.0,3.0,1.0,0.0,0.0,2.0,,1.0,LaLiga Hypermotion,2026-12-07,67
+401883098,8447,Córdoba,home,300285,Cristian Carracedo,RF,True,False,False,1.0,2.0,2.0,1.0,0.0,0.0,5.0,,1.0,LaLiga Hypermotion,2026-12-07,90
+401883098,8447,Córdoba,home,141666,Nélson Monte,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga Hypermotion,2026-12-07,6
+401883098,8447,Córdoba,home,378408,Egoitz Muñoz,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga Hypermotion,2026-12-07,0
+401883098,8447,Córdoba,home,311040,Kevin Villodres,SUB,False,True,False,1.0,0.0,3.0,2.0,0.0,0.0,1.0,,0.0,LaLiga Hypermotion,2026-12-07,23
+401883098,8447,Córdoba,home,363063,Salim El Jebari,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga Hypermotion,2026-12-07,0
+401883098,8447,Córdoba,home,359361,Enol Rodríguez,SUB,False,True,False,0.0,1.0,0.0,0.0,0.0,0.0,1.0,,0.0,LaLiga Hypermotion,2026-12-07,17
+401883098,8447,Córdoba,home,113187,Víctor Sánchez,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga Hypermotion,2026-12-07,0
+401883098,8447,Córdoba,home,312005,Damián,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga Hypermotion,2026-12-07,6
+401883098,8447,Córdoba,home,289625,Álex Martín,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga Hypermotion,2026-12-07,0
+401883098,8447,Córdoba,home,362882,Guilherme Fernandes,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,LaLiga Hypermotion,2026-12-07,0
+401883098,8447,Córdoba,home,354360,Youssouf Diarra,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,0.0,LaLiga Hypermotion,2026-12-07,16
+401883098,8447,Córdoba,home,353812,Ibai Sanz,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga Hypermotion,2026-12-07,0
+401883098,8447,Córdoba,home,297164,Theo Zidane,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga Hypermotion,2026-12-07,0
+401883098,98,Las Palmas,away,239387,Caro,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,4.0,LaLiga Hypermotion,2026-12-07,90
+401883098,98,Las Palmas,away,367729,Juanma Herzog,CD-L,True,False,False,0.0,0.0,3.0,1.0,0.0,0.0,1.0,,4.0,LaLiga Hypermotion,2026-12-07,90
+401883098,98,Las Palmas,away,121611,Álex Suárez,CD-R,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,4.0,LaLiga Hypermotion,2026-12-07,90
+401883098,98,Las Palmas,away,272870,Enzo Loiodice,DM,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,3.0,LaLiga Hypermotion,2026-12-07,74
+401883098,98,Las Palmas,away,3144268,Adrián Rodríguez Del Rosario,LB,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,1.0,LaLiga Hypermotion,2026-12-07,60
+401883098,98,Las Palmas,away,388727,Valentín Pezzolesi,RB,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,2.0,,4.0,LaLiga Hypermotion,2026-12-07,90
+401883098,98,Las Palmas,away,292774,Manu Fuster,CM-L,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,4.0,LaLiga Hypermotion,2026-12-07,90
+401883098,98,Las Palmas,away,288936,Kirian Rodríguez,CM-R,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,3.0,LaLiga Hypermotion,2026-12-07,83
+401883098,98,Las Palmas,away,241461,Elias Romero,LM,True,False,True,0.0,0.0,1.0,1.0,0.0,0.0,0.0,,1.0,LaLiga Hypermotion,2026-12-07,60
+401883098,98,Las Palmas,away,280489,Iván Jaime,RM,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,4.0,LaLiga Hypermotion,2026-12-07,90
+401883098,98,Las Palmas,away,162453,Jesé,F,True,False,True,0.0,0.0,3.0,2.0,0.0,0.0,0.0,,3.0,LaLiga Hypermotion,2026-12-07,73
+401883098,98,Las Palmas,away,184759,Sergio Ruiz,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,LaLiga Hypermotion,2026-12-07,7
+401883098,98,Las Palmas,away,136272,Jorge Valverde,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,LaLiga Hypermotion,2026-12-07,0
+401883098,98,Las Palmas,away,375799,Andrés Rodríguez,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga Hypermotion,2026-12-07,0
+401883098,98,Las Palmas,away,367731,Iñaki González,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,LaLiga Hypermotion,2026-12-07,16
+401883098,98,Las Palmas,away,307916,Marvin,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,3.0,LaLiga Hypermotion,2026-12-07,30
+401883098,98,Las Palmas,away,256836,Nicholas Opoku,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga Hypermotion,2026-12-07,0
+401883098,98,Las Palmas,away,406376,Adri Suárez,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,LaLiga Hypermotion,2026-12-07,0
+401883098,98,Las Palmas,away,325873,Ale García,SUB,False,True,False,1.0,0.0,2.0,1.0,0.0,0.0,1.0,,3.0,LaLiga Hypermotion,2026-12-07,30
+401883098,98,Las Palmas,away,387901,Mateo Acimovic,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga Hypermotion,2026-12-07,0
+401883098,98,Las Palmas,away,165671,Jefté,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,LaLiga Hypermotion,2026-12-07,17
+401883098,98,Las Palmas,away,335952,Giovanni Bonfanti,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,LaLiga Hypermotion,2026-12-07,0
+401875011,17530,Venezia,home,289560,Filip Stankovic,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,Serie A,2026-12-07,90
+401875011,17530,Venezia,home,186457,Matías Moreno,CD,True,False,True,0.0,0.0,1.0,0.0,1.0,0.0,1.0,,1.0,Serie A,2026-12-07,45
+401875011,17530,Venezia,home,170663,Juan Jesus,CD-L,True,False,False,0.0,0.0,1.0,1.0,0.0,0.0,2.0,,1.0,Serie A,2026-12-07,90
+401875011,17530,Venezia,home,328300,Redouane Halhal,CD-R,True,False,False,0.0,0.0,3.0,1.0,0.0,0.0,0.0,,1.0,Serie A,2026-12-07,90
+401875011,17530,Venezia,home,263705,Gianluca Busio,CM-L,True,False,True,0.0,0.0,3.0,1.0,1.0,0.0,0.0,,1.0,Serie A,2026-12-07,70
+401875011,17530,Venezia,home,276636,Enrique Perez,CM-R,True,False,True,0.0,0.0,1.0,0.0,1.0,0.0,3.0,,1.0,Serie A,2026-12-07,53
+401875011,17530,Venezia,home,275015,Simon Sohm,AM,True,False,True,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,1.0,Serie A,2026-12-07,45
+401875011,17530,Venezia,home,181192,Ridgeciano Haps,LM,True,False,False,0.0,0.0,4.0,1.0,0.0,0.0,2.0,,1.0,Serie A,2026-12-07,90
+401875011,17530,Venezia,home,346916,Antoine Hainaut,RM,True,False,False,0.0,1.0,3.0,1.0,1.0,0.0,2.0,,1.0,Serie A,2026-12-07,90
+401875011,17530,Venezia,home,288472,Akor Adams,CF-L,True,False,True,0.0,0.0,4.0,0.0,0.0,0.0,2.0,,1.0,Serie A,2026-12-07,83
+401875011,17530,Venezia,home,265926,John Yeboah,CF-R,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,1.0,,1.0,Serie A,2026-12-07,90
+401875011,17530,Venezia,home,405754,Kornel Lisman,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,17530,Venezia,home,345152,Joel Schingtienne,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,17530,Venezia,home,388285,Toni Fernández,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,20
+401875011,17530,Venezia,home,361838,Lamine Dabo,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,17530,Venezia,home,260188,Pasquale Mazzocchi,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,7
+401875011,17530,Venezia,home,366972,Matteo Dagasso,SUB,False,True,False,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,45
+401875011,17530,Venezia,home,275983,Thierry Correia,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,17530,Venezia,home,259357,Lion Lauberbach,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,17530,Venezia,home,345713,Richie Sagrado,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,17530,Venezia,home,275227,Thorir Johann Helgason,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,17530,Venezia,home,342763,Albion Rrahmani,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,17530,Venezia,home,286317,Andrea Adorante,SUB,False,True,False,2.0,0.0,4.0,3.0,0.0,0.0,1.0,,0.0,Serie A,2026-12-07,45
+401875011,17530,Venezia,home,286128,Armel Bella-Kotchap,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,17530,Venezia,home,221057,Toma Basic,SUB,False,True,False,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,37
+401875011,17530,Venezia,home,184737,Lorenzo Montipò,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie A,2026-12-07,0
+401875011,3997,Sassuolo,away,259838,Arijanet Muric,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.0,2.0,Serie A,2026-12-07,90
+401875011,3997,Sassuolo,away,194766,Duje Caleta-Car,CD-L,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,2.0,Serie A,2026-12-07,90
+401875011,3997,Sassuolo,away,272873,Jay Idzes,CD-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,Serie A,2026-12-07,90
+401875011,3997,Sassuolo,away,290418,Josh Doig,LB,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,2.0,Serie A,2026-12-07,82
+401875011,3997,Sassuolo,away,288483,Sebastian Walukiewicz,RB,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,Serie A,2026-12-07,81
+401875011,3997,Sassuolo,away,135743,Nemanja Matic,CM,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,2.0,Serie A,2026-12-07,90
+401875011,3997,Sassuolo,away,284212,Kristian Thorstvedt,LM,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,2.0,,2.0,Serie A,2026-12-07,82
+401875011,3997,Sassuolo,away,384170,Darryl Bakola,RM,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,45
+401875011,3997,Sassuolo,away,283375,Kieron Bowie,F,True,False,False,1.0,0.0,1.0,1.0,0.0,1.0,2.0,,0.0,Serie A,2026-12-07,18
+401875011,3997,Sassuolo,away,272719,Armand Laurienté,LF,True,False,True,0.0,0.0,1.0,0.0,1.0,0.0,0.0,,1.0,Serie A,2026-12-07,71
+401875011,3997,Sassuolo,away,173817,Domenico Berardi,RF,True,False,False,0.0,0.0,4.0,0.0,0.0,0.0,3.0,,2.0,Serie A,2026-12-07,90
+401875011,3997,Sassuolo,away,291729,Cas Odenthal,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,3997,Sassuolo,away,288788,Andrea Ghion,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,3997,Sassuolo,away,233088,Nicholas Pierini,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,3997,Sassuolo,away,331231,Benjamín Domínguez,SUB,False,True,False,0.0,0.0,1.0,1.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,8
+401875011,3997,Sassuolo,away,330259,Cristian Volpato,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,3997,Sassuolo,away,304217,Rafael Obrador,SUB,False,True,False,0.0,0.0,1.0,1.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,8
+401875011,3997,Sassuolo,away,347018,Sulemana,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Serie A,2026-12-07,19
+401875011,3997,Sassuolo,away,303980,Laurs Skjellerup,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,3997,Sassuolo,away,292199,Ignace van der Brempt,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,2.0,Serie A,2026-12-07,45
+401875011,3997,Sassuolo,away,234305,Giacomo Satalino,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie A,2026-12-07,0
+401875011,3997,Sassuolo,away,413868,Lorenzo Nyarko,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie A,2026-12-07,0
+401875011,3997,Sassuolo,away,287677,Fali Candé,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,3997,Sassuolo,away,412248,Simone Cinquegrano,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,3997,Sassuolo,away,347408,Luca Lipani,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875011,3997,Sassuolo,away,286929,Sebastiano Esposito,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,9
+401875107,109,Fiorentina,home,108482,David de Gea,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,Serie A,2026-12-07,90
+401875107,109,Fiorentina,home,262481,Luca Ranieri,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Serie A,2026-12-07,90
+401875107,109,Fiorentina,home,310216,Radu Dragusin,CD-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,1.0,Serie A,2026-12-07,90
+401875107,109,Fiorentina,home,401558,Víctor Valdepeñas,LB,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Serie A,2026-12-07,30
+401875107,109,Fiorentina,home,367861,Álex Jiménez,RB,True,False,False,0.0,1.0,2.0,0.0,0.0,0.0,0.0,,1.0,Serie A,2026-12-07,90
+401875107,109,Fiorentina,home,386989,Christ Inao Oulaï,CM,True,False,False,1.0,0.0,2.0,1.0,0.0,0.0,1.0,,1.0,Serie A,2026-12-07,90
+401875107,109,Fiorentina,home,276237,Marco Brescianini,LM,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,1.0,Serie A,2026-12-07,90
+401875107,109,Fiorentina,home,360061,Cher Ndour,RM,True,False,False,0.0,0.0,3.0,2.0,0.0,0.0,2.0,,1.0,Serie A,2026-12-07,90
+401875107,109,Fiorentina,home,312757,Mateo Pellegrino,F,True,False,True,2.0,0.0,8.0,4.0,0.0,0.0,2.0,,1.0,Serie A,2026-12-07,88
+401875107,109,Fiorentina,home,262591,Pedro Gonçalves,LF,True,False,True,0.0,0.0,6.0,3.0,1.0,0.0,1.0,,1.0,Serie A,2026-12-07,76
+401875107,109,Fiorentina,home,376473,Franco Mastantuono,RF,True,False,True,0.0,0.0,3.0,0.0,0.0,0.0,0.0,,1.0,Serie A,2026-12-07,76
+401875107,109,Fiorentina,home,297784,Wilfried Gnonto,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875107,109,Fiorentina,home,289511,Beto,SUB,False,True,False,0.0,1.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,2
+401875107,109,Fiorentina,home,3118047,Brando Mazzeo,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875107,109,Fiorentina,home,367743,Alieu Njie,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,14
+401875107,109,Fiorentina,home,168453,Dodô,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875107,109,Fiorentina,home,139008,João Mário,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,2.0,,0.0,Serie A,2026-12-07,60
+401875107,109,Fiorentina,home,249668,Oliver Christensen,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie A,2026-12-07,0
+401875107,109,Fiorentina,home,3097232,Robert-Daniel Corduneanu,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875107,109,Fiorentina,home,356213,Arthur Atta,SUB,False,True,False,0.0,0.0,1.0,1.0,0.0,0.0,1.0,,0.0,Serie A,2026-12-07,14
+401875107,109,Fiorentina,home,276254,Nicolò Fagioli,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875107,109,Fiorentina,home,164581,Luca Lezzerini,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie A,2026-12-07,0
+401875107,2925,Cagliari,away,278987,Elia Caprile,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8.0,3.0,Serie A,2026-12-07,90
+401875107,2925,Cagliari,away,361506,Juan Rodríguez,CD-L,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,Serie A,2026-12-07,45
+401875107,2925,Cagliari,away,186437,Alessandro Deiola,CD-R,True,False,True,0.0,0.0,1.0,0.0,1.0,0.0,0.0,,2.0,Serie A,2026-12-07,89
+401875107,2925,Cagliari,away,322913,Adam Obert,LB,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,3.0,Serie A,2026-12-07,90
+401875107,2925,Cagliari,away,332684,Zé Pedro,RB,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,3.0,Serie A,2026-12-07,90
+401875107,2925,Cagliari,away,202332,Harry Winks,CM,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,2.0,Serie A,2026-12-07,81
+401875107,2925,Cagliari,away,6729,Alessandro Romano,CM-L,True,False,True,0.0,0.0,1.0,1.0,1.0,0.0,1.0,,2.0,Serie A,2026-12-07,81
+401875107,2925,Cagliari,away,272745,Michel Adopo,CM-R,True,False,False,1.0,0.0,3.0,2.0,0.0,0.0,1.0,,3.0,Serie A,2026-12-07,90
+401875107,2925,Cagliari,away,418819,Paul Mendy,F,True,False,False,0.0,0.0,0.0,0.0,0.0,1.0,3.0,,2.0,Serie A,2026-12-07,87
+401875107,2925,Cagliari,away,290545,Daniel Maldini,CF-L,True,False,False,0.0,1.0,0.0,0.0,0.0,0.0,2.0,,3.0,Serie A,2026-12-07,90
+401875107,2925,Cagliari,away,333938,Jacopo Fazzini,CF-R,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,2.0,Serie A,2026-12-07,63
+401875107,2925,Cagliari,away,411232,Nicola Grandu,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Serie A,2026-12-07,45
+401875107,2925,Cagliari,away,303910,Giuseppe Aurelio,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875107,2925,Cagliari,away,193977,Roberto Gagliardini,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Serie A,2026-12-07,9
+401875107,2925,Cagliari,away,304151,Kevin Carlos,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Serie A,2026-12-07,1
+401875107,2925,Cagliari,away,407932,Ivan Sulev,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875107,2925,Cagliari,away,387036,Riyad Idrissi,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Serie A,2026-12-07,27
+401875107,2925,Cagliari,away,307860,Riccardo Ciervo,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875107,2925,Cagliari,away,407931,Yael Trepy,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875107,2925,Cagliari,away,345390,Yanis Massolin,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875107,2925,Cagliari,away,265965,Yukinari Sugawara,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875107,2925,Cagliari,away,224187,Boris Radunovic,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie A,2026-12-07,0
+401875107,2925,Cagliari,away,261173,M'Bala Nzola,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875107,2925,Cagliari,away,387844,Alessandro Sugamele,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie A,2026-12-07,0
+401875107,2925,Cagliari,away,306210,Alen Sherri,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie A,2026-12-07,0
+401875107,2925,Cagliari,away,324705,Alieu Fadera,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Serie A,2026-12-07,9
+401899507,4059,Benevento,home,180714,Gianmarco Vannucchi,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,Serie B,2026-12-08,90
+401899507,4059,Benevento,home,132063,Luca Caldirola,CD-L,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,1.0,Serie B,2026-12-08,81
+401899507,4059,Benevento,home,310796,Pietro Saio,CD-R,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,2.0,,1.0,Serie B,2026-12-08,90
+401899507,4059,Benevento,home,276253,Pietro Beruatto,LB,True,False,True,0.0,0.0,3.0,0.0,0.0,0.0,0.0,,1.0,Serie B,2026-12-08,74
+401899507,4059,Benevento,home,234425,Leonardo Sernicola,RB,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,1.0,Serie B,2026-12-08,90
+401899507,4059,Benevento,home,233087,David Okereke,AM,True,False,True,2.0,0.0,5.0,3.0,0.0,0.0,0.0,,1.0,Serie B,2026-12-08,74
+401899507,4059,Benevento,home,153307,Mattia Maita,LM,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,1.0,Serie B,2026-12-08,90
+401899507,4059,Benevento,home,269096,Christian Kouan,RM,True,False,False,0.0,1.0,4.0,2.0,0.0,0.0,3.0,,1.0,Serie B,2026-12-08,90
+401899507,4059,Benevento,home,222658,Francesco Salvemini,F,True,False,False,0.0,1.0,3.0,0.0,0.0,0.0,1.0,,1.0,Serie B,2026-12-08,90
+401899507,4059,Benevento,home,279953,Pier Luigi Simonetti,AM-L,True,False,True,0.0,0.0,2.0,1.0,0.0,0.0,1.0,,1.0,Serie B,2026-12-08,66
+401899507,4059,Benevento,home,353352,Luigi Cherubini,AM-R,True,False,True,0.0,0.0,3.0,0.0,1.0,0.0,1.0,,1.0,Serie B,2026-12-08,66
+401899507,4059,Benevento,home,372786,Mattia Mannini,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899507,4059,Benevento,home,3099490,Manuel Esposito,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie B,2026-12-08,0
+401899507,4059,Benevento,home,3099459,Guglielmo Mignani,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899507,4059,Benevento,home,324528,Emanuele Schimmenti,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899507,4059,Benevento,home,308300,Davide Lamesta,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,16
+401899507,4059,Benevento,home,3105901,Logan Gaspar Queiroz De Freitas,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899507,4059,Benevento,home,333742,Antonio Prisco,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899507,4059,Benevento,home,297232,Christian Dalle Mura,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,9
+401899507,4059,Benevento,home,142164,Simone Verdi,SUB,False,True,False,1.0,0.0,1.0,1.0,0.0,0.0,1.0,,0.0,Serie B,2026-12-08,24
+401899507,4059,Benevento,home,3099478,Raffaele Romano,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,16
+401899507,4059,Benevento,home,323150,Antonis Siatounis,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,24
+401899507,4059,Benevento,home,227274,Marco Tumminello,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899507,3952,Padova,away,291578,Alessandro Sorrentino,G,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,0.0,4.0,3.0,Serie B,2026-12-08,90
+401899507,3952,Padova,away,3099462,Enrico Silletti,CD,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,3.0,Serie B,2026-12-08,90
+401899507,3952,Padova,away,288351,Christian Pastina,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,3.0,Serie B,2026-12-08,90
+401899507,3952,Padova,away,241354,Lorenzo Carissoni,CD-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,3.0,Serie B,2026-12-08,90
+401899507,3952,Padova,away,366443,Kevin Varas Marcillo,CM-L,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Serie B,2026-12-08,45
+401899507,3952,Padova,away,387018,Pietro Fusi,CM-R,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,2.0,Serie B,2026-12-08,60
+401899507,3952,Padova,away,251733,Marco Pompetti,AM,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,2.0,Serie B,2026-12-08,60
+401899507,3952,Padova,away,387835,Matteo Cocchi,LM,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Serie B,2026-12-08,45
+401899507,3952,Padova,away,387014,Alessandro Capelli,RM,True,False,False,0.0,1.0,0.0,0.0,0.0,0.0,0.0,,3.0,Serie B,2026-12-08,90
+401899507,3952,Padova,away,195998,Francesco Di Mariano,CF-L,True,False,True,1.0,0.0,1.0,1.0,0.0,0.0,2.0,,3.0,Serie B,2026-12-08,77
+401899507,3952,Padova,away,278778,Luca Moro,CF-R,True,False,False,0.0,0.0,1.0,0.0,1.0,0.0,1.0,,3.0,Serie B,2026-12-08,90
+401899507,3952,Padova,away,354804,Simone Scaglia,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie B,2026-12-08,0
+401899507,3952,Padova,away,359679,Alessandro Seghetti,SUB,False,True,False,0.0,0.0,1.0,1.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,13
+401899507,3952,Padova,away,346866,Giovanni Giunti,SUB,False,True,False,0.0,0.0,1.0,1.0,0.0,0.0,0.0,,2.0,Serie B,2026-12-08,45
+401899507,3952,Padova,away,300982,Emanuele Zuelli,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,1.0,Serie B,2026-12-08,30
+401899507,3952,Padova,away,5334156,Simone Tonini,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899507,3952,Padova,away,3099457,Diego Marcolini,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Serie B,2026-12-08,30
+401899507,3952,Padova,away,213122,Mattia Bortolussi,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899507,3952,Padova,away,366298,Louis Mouquet,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie B,2026-12-08,0
+401899507,3952,Padova,away,387016,Carlo Faedo,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,Serie B,2026-12-08,45
+401899506,3988,Carrarese,home,270186,Semuel Pizzignacco,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,0.0,Serie B,2026-12-08,90
+401899506,3988,Carrarese,home,387879,Filippo Oliana,CD,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,3.0,,0.0,Serie B,2026-12-08,90
+401899506,3988,Carrarese,home,379646,Filippo Reale,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,0.0,Serie B,2026-12-08,90
+401899506,3988,Carrarese,home,359648,Fabio Ruggeri,CD-R,True,False,False,0.0,0.0,1.0,0.0,1.0,0.0,2.0,,0.0,Serie B,2026-12-08,90
+401899506,3988,Carrarese,home,366914,Jacopo Martini,CM-L,True,False,False,0.0,1.0,0.0,0.0,1.0,0.0,2.0,,0.0,Serie B,2026-12-08,90
+401899506,3988,Carrarese,home,388551,Gabriele Parlanti,CM-R,True,False,True,1.0,1.0,4.0,2.0,0.0,0.0,1.0,,0.0,Serie B,2026-12-08,88
+401899506,3988,Carrarese,home,305676,Matthias Braunöder,AM,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,90
+401899506,3988,Carrarese,home,355999,Jonas Rouhi,LM,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,0.0,,0.0,Serie B,2026-12-08,90
+401899506,3988,Carrarese,home,181286,Niccolò Belloni,RM,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,4.0,,0.0,Serie B,2026-12-08,88
+401899506,3988,Carrarese,home,346625,Fabio Abiuso,F,True,False,True,1.0,0.0,5.0,1.0,0.0,0.0,1.0,,0.0,Serie B,2026-12-08,78
+401899506,3988,Carrarese,home,394995,Tommaso Rubino,RCF,True,False,True,0.0,0.0,2.0,0.0,0.0,0.0,1.0,,0.0,Serie B,2026-12-08,61
+401899506,3988,Carrarese,home,208525,Mattia Finotto,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899506,3988,Carrarese,home,415197,Tommaso Macchioni,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899506,3988,Carrarese,home,297215,Nicolò Cudrig,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,2
+401899506,3988,Carrarese,home,297227,Nicholas Bonfanti,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899506,3988,Carrarese,home,310963,Giovanni Garofani,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie B,2026-12-08,0
+401899506,3988,Carrarese,home,397477,David Vujevic,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899506,3988,Carrarese,home,364026,Luka Topalovic,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899506,3988,Carrarese,home,403083,Lorenzo Romani,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,29
+401899506,3988,Carrarese,home,355412,Tommaso Guercio,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,0.0,Serie B,2026-12-08,2
+401899506,3988,Carrarese,home,325173,Giacomo Marconi,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899506,3988,Carrarese,home,411462,Yanis Khafi,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899506,3988,Carrarese,home,337127,Moustapha Cissé,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,12
+401899506,3956,Pisa,away,181784,Simone Scuffet,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,Serie B,2026-12-08,90
+401899506,3956,Pisa,away,267942,Simone Canestrelli,CD,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,2.0,Serie B,2026-12-08,90
+401899506,3956,Pisa,away,382742,Rosen Bozhinov,CD-L,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,2.0,,2.0,Serie B,2026-12-08,69
+401899506,3956,Pisa,away,194758,Arturo Calabresi,CD-R,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,1.0,Serie B,2026-12-08,55
+401899506,3956,Pisa,away,345782,Omar Correia,CM-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,2.0,Serie B,2026-12-08,90
+401899506,3956,Pisa,away,297231,Giuseppe Leone,CM-R,True,False,False,0.0,0.0,0.0,0.0,0.0,1.0,1.0,,2.0,Serie B,2026-12-08,88
+401899506,3956,Pisa,away,256212,Mehdi Léris,LM,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,2.0,Serie B,2026-12-08,90
+401899506,3956,Pisa,away,277459,Simone Zanon,RM,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,2.0,,2.0,Serie B,2026-12-08,90
+401899506,3956,Pisa,away,346590,Filippo Pittarello,F,True,False,False,0.0,0.0,2.0,1.0,1.0,0.0,1.0,,2.0,Serie B,2026-12-08,90
+401899506,3956,Pisa,away,357855,Emanuele Rao,CF-L,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,2.0,Serie B,2026-12-08,90
+401899506,3956,Pisa,away,260237,Matteo Tramoni,CF-R,True,False,True,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,45
+401899506,3956,Pisa,away,356226,Ichem Ferrah,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899506,3956,Pisa,away,340184,Isak Vural,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899506,3956,Pisa,away,324253,Gabriele Piccinini,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,0.0,Serie B,2026-12-08,21
+401899506,3956,Pisa,away,154425,Francesco Coppola,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899506,3956,Pisa,away,233560,Alessandro Confente,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie B,2026-12-08,0
+401899506,3956,Pisa,away,388857,Tommaso Marras,SUB,False,True,False,0.0,0.0,1.0,0.0,1.0,0.0,2.0,,2.0,Serie B,2026-12-08,45
+401899506,3956,Pisa,away,239917,Leonardo Loria,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie B,2026-12-08,0
+401899506,3956,Pisa,away,207874,Stefano Moreo,SUB,False,True,False,0.0,0.0,1.0,1.0,0.0,0.0,2.0,,1.0,Serie B,2026-12-08,35
+401899506,3956,Pisa,away,144600,Antonio Caracciolo,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899506,3956,Pisa,away,3123176,Jacopo Frosali,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899506,3956,Pisa,away,291045,Tomás Esteves,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899502,120,Vicenza,home,226114,Riccardo Gagno,G,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.0,3.0,Serie B,2026-12-08,44
+401899502,120,Vicenza,home,243160,Giuseppe Cuomo,CD,True,False,False,0.0,0.0,1.0,0.0,1.0,0.0,1.0,,4.0,Serie B,2026-12-08,90
+401899502,120,Vicenza,home,227272,Riccardo Marchizza,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,4.0,Serie B,2026-12-08,90
+401899502,120,Vicenza,home,408747,Lorenzo Caferri,CD-R,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,4.0,Serie B,2026-12-08,90
+401899502,120,Vicenza,home,232263,Loris Zonta,CM-L,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,4.0,Serie B,2026-12-08,90
+401899502,120,Vicenza,home,255917,Marco Carraro,CM-R,True,False,True,0.0,0.0,1.0,1.0,0.0,0.0,1.0,,4.0,Serie B,2026-12-08,60
+401899502,120,Vicenza,home,139990,Filippo Costa,LM,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,4.0,Serie B,2026-12-08,90
+401899502,120,Vicenza,home,170650,Niccolò Brighenti,RM,True,False,True,0.0,0.0,1.0,0.0,1.0,0.0,0.0,,4.0,Serie B,2026-12-08,45
+401899502,120,Vicenza,home,323155,Silvio Merkaj,F,True,False,False,0.0,0.0,1.0,0.0,1.0,0.0,3.0,,4.0,Serie B,2026-12-08,90
+401899502,120,Vicenza,home,153327,Mattia Valoti,CF-L,True,False,True,0.0,0.0,3.0,2.0,1.0,0.0,3.0,,4.0,Serie B,2026-12-08,71
+401899502,120,Vicenza,home,346479,Alessandro Pietrelli,CF-R,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,4.0,Serie B,2026-12-08,45
+401899502,120,Vicenza,home,277395,Fabrizio Bagheria,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie B,2026-12-08,0
+401899502,120,Vicenza,home,408744,Matteo Vescovi,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899502,120,Vicenza,home,325048,Thomas Sandon,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899502,120,Vicenza,home,303576,Andrea Papetti,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,45
+401899502,120,Vicenza,home,291212,Nicola Rauti,SUB,False,True,False,0.0,0.0,1.0,1.0,0.0,0.0,1.0,,0.0,Serie B,2026-12-08,19
+401899502,120,Vicenza,home,408745,Giulio Pellizzari,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,0.0,Serie B,2026-12-08,45
+401899502,120,Vicenza,home,367436,Tommaso Corazza,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899502,120,Vicenza,home,260486,Maxime Leverbe,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899502,120,Vicenza,home,346961,Raul Talarico,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899502,120,Vicenza,home,196085,Gabriele Moncini,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899502,120,Vicenza,home,192254,Alessandro Bellemo,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,30
+401899502,120,Vicenza,home,346384,Elia Tantalocchi,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,Serie B,2026-12-08,46
+401899502,3991,Mantova,away,138836,Francesco Bardi,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,Serie B,2026-12-08,90
+401899502,3991,Mantova,away,282649,Stefano Cella,CD,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Serie B,2026-12-08,90
+401899502,3991,Mantova,away,387007,Alessio Castellini,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Serie B,2026-12-08,90
+401899502,3991,Mantova,away,363070,Tommaso Del Lungo,CD-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Serie B,2026-12-08,90
+401899502,3991,Mantova,away,362896,Lorenzo Ignacchiti,CM-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Serie B,2026-12-08,90
+401899502,3991,Mantova,away,285718,Simone Trimboli,CM-R,True,False,True,0.0,0.0,1.0,1.0,1.0,0.0,1.0,,0.0,Serie B,2026-12-08,62
+401899502,3991,Mantova,away,379808,Fahem Benaissa-Yahia,LM,True,False,True,0.0,1.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,74
+401899502,3991,Mantova,away,367744,Jonathan Silva,RM,True,False,True,0.0,0.0,1.0,1.0,0.0,0.0,1.0,,0.0,Serie B,2026-12-08,78
+401899502,3991,Mantova,away,322245,Vanja Vlahovic,F,True,False,True,2.0,0.0,4.0,3.0,0.0,0.0,2.0,,0.0,Serie B,2026-12-08,62
+401899502,3991,Mantova,away,365697,Rachid Kouda,CF-L,True,False,True,1.0,2.0,3.0,2.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,73
+401899502,3991,Mantova,away,322795,Rares Ilie,CF-R,True,False,False,1.0,0.0,4.0,3.0,0.0,0.0,1.0,,1.0,Serie B,2026-12-08,90
+401899502,3991,Mantova,away,3105904,Ismael Cajazzo,SUB,False,True,False,0.0,0.0,2.0,1.0,0.0,0.0,0.0,,1.0,Serie B,2026-12-08,17
+401899502,3991,Mantova,away,356575,Flavio Paoletti,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,1.0,Serie B,2026-12-08,28
+401899502,3991,Mantova,away,309596,David Wieser,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899502,3991,Mantova,away,284049,Luca Gemello,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie B,2026-12-08,0
+401899502,3991,Mantova,away,268195,Manuel Gasparini,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Serie B,2026-12-08,0
+401899502,3991,Mantova,away,285165,Nicolò Radaelli,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Serie B,2026-12-08,12
+401899502,3991,Mantova,away,277182,Andrea Meroni,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899502,3991,Mantova,away,405772,Jean-Pierre Mboyo,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Serie B,2026-12-08,0
+401899502,3991,Mantova,away,192461,Ettore Gliozzi,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Serie B,2026-12-08,28
+401899502,3991,Mantova,away,3100042,Filippo Vesentini,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Serie B,2026-12-08,16
+401876675,7719,Rodez Aveyron,home,231381,Quentin Braat,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.0,1.0,Ligue 2,2026-12-07,90
+401876675,7719,Rodez Aveyron,home,323044,Mathis Magnin,CD,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,3.0,,1.0,Ligue 2,2026-12-07,90
+401876675,7719,Rodez Aveyron,home,358733,Raphael Lipinski,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Ligue 2,2026-12-07,90
+401876675,7719,Rodez Aveyron,home,386378,Loni Quenabio,CD-R,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,1.0,Ligue 2,2026-12-07,90
+401876675,7719,Rodez Aveyron,home,301249,Ryan Ponti,LB,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,1.0,Ligue 2,2026-12-07,90
+401876675,7719,Rodez Aveyron,home,291263,Steven Luyambulabiwa,RB,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,1.0,Ligue 2,2026-12-07,83
+401876675,7719,Rodez Aveyron,home,304202,Damjan Pavlovic,CM,True,False,True,0.0,0.0,1.0,1.0,1.0,0.0,4.0,,1.0,Ligue 2,2026-12-07,83
+401876675,7719,Rodez Aveyron,home,333032,Octave Joly,CM-L,True,False,True,0.0,0.0,1.0,1.0,0.0,0.0,1.0,,1.0,Ligue 2,2026-12-07,68
+401876675,7719,Rodez Aveyron,home,366714,Antonin Cartillier,CM-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Ligue 2,2026-12-07,90
+401876675,7719,Rodez Aveyron,home,297156,Kelian Nsona,CF-L,True,False,True,0.0,0.0,2.0,0.0,0.0,0.0,1.0,,1.0,Ligue 2,2026-12-07,89
+401876675,7719,Rodez Aveyron,home,345151,Nachon Nsingi,CF-R,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,3.0,,1.0,Ligue 2,2026-12-07,68
+401876675,7719,Rodez Aveyron,home,318030,Hermann Tebily,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,0
+401876675,7719,Rodez Aveyron,home,291714,Jean Lambert Evans,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,22
+401876675,7719,Rodez Aveyron,home,161735,Mohamed Sylla,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,7
+401876675,7719,Rodez Aveyron,home,304737,Kenny Nagera,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,1
+401876675,7719,Rodez Aveyron,home,304184,Lucas Margueron,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Ligue 2,2026-12-07,0
+401876675,7719,Rodez Aveyron,home,290756,Marco Essimi,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,7
+401876675,7719,Rodez Aveyron,home,394414,Corentin Issanchou,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,0
+401876675,7719,Rodez Aveyron,home,362756,Mathis Touho,SUB,False,True,False,0.0,0.0,3.0,2.0,0.0,0.0,1.0,,0.0,Ligue 2,2026-12-07,22
+401876675,7719,Rodez Aveyron,home,406419,Luzolo Vangi Vungele,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,0
+401876675,3243,Stade de Reims,away,346756,Tom Hülsmann,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,0.0,Ligue 2,2026-12-07,90
+401876675,3243,Stade de Reims,away,337021,Samuel Junior Kotto,CD-L,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,90
+401876675,3243,Stade de Reims,away,236945,Joseph Okumu,CD-R,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,82
+401876675,3243,Stade de Reims,away,321099,Daouda Guindo,LB,True,False,False,0.0,0.0,3.0,1.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,90
+401876675,3243,Stade de Reims,away,404548,Jean Mambuku,RB,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,90
+401876675,3243,Stade de Reims,away,329454,Yaya Fofana,AM,True,False,False,0.0,0.0,3.0,1.0,0.0,0.0,1.0,,0.0,Ligue 2,2026-12-07,90
+401876675,3243,Stade de Reims,away,308154,Theo Leoni,LM,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,2.0,,0.0,Ligue 2,2026-12-07,90
+401876675,3243,Stade de Reims,away,3103587,John Otomewo,RM,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,0.0,Ligue 2,2026-12-07,76
+401876675,3243,Stade de Reims,away,314409,Sambou Soumano,F,True,False,True,0.0,0.0,2.0,2.0,0.0,0.0,1.0,,0.0,Ligue 2,2026-12-07,76
+401876675,3243,Stade de Reims,away,281462,Mohamed Daramy,AM-L,True,False,True,1.0,0.0,2.0,1.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,37
+401876675,3243,Stade de Reims,away,372081,Ange Tia,AM-R,True,False,False,0.0,1.0,1.0,0.0,1.0,0.0,1.0,,0.0,Ligue 2,2026-12-07,90
+401876675,3243,Stade de Reims,away,313053,John Finn,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,14
+401876675,3243,Stade de Reims,away,306334,Edin Omeragic,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Ligue 2,2026-12-07,0
+401876675,3243,Stade de Reims,away,281525,Youssef El Kachati,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,14
+401876675,3243,Stade de Reims,away,231918,Sergio Akieme,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,0
+401876675,3243,Stade de Reims,away,373593,N'Tamon Elie Ahouonon,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,8
+401876675,3243,Stade de Reims,away,308598,Armel Junior Zohouri,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,0
+401876675,3243,Stade de Reims,away,3144205,Papus Naser Ouattara,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,0
+401876675,3243,Stade de Reims,away,413856,Tidiane Diarrassouba,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Ligue 2,2026-12-07,0
+401876675,3243,Stade de Reims,away,404391,Seydou Dembélé,SUB,False,True,False,0.0,0.0,3.0,2.0,0.0,0.0,2.0,,0.0,Ligue 2,2026-12-07,53
+401885384,21613,Alverca,home,302601,Matheus Mendes,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,Liga Portugal,2026-12-07,90
+401885384,21613,Alverca,home,120708,Sergi Gómez,CD,True,False,False,0.0,1.0,0.0,0.0,0.0,0.0,0.0,,2.0,Liga Portugal,2026-12-07,90
+401885384,21613,Alverca,home,360071,Julián Martinez,CD-L,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,2.0,,2.0,Liga Portugal,2026-12-07,90
+401885384,21613,Alverca,home,364697,Steven Baseya,CD-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,Liga Portugal,2026-12-07,90
+401885384,21613,Alverca,home,399003,Davy Gui,CM-L,True,False,False,0.0,0.0,2.0,1.0,0.0,0.0,2.0,,2.0,Liga Portugal,2026-12-07,90
+401885384,21613,Alverca,home,304380,Ian Luccas,CM-R,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,2.0,Liga Portugal,2026-12-07,83
+401885384,21613,Alverca,home,380857,Isaac James,LM,True,False,True,0.0,1.0,0.0,0.0,0.0,0.0,2.0,,2.0,Liga Portugal,2026-12-07,83
+401885384,21613,Alverca,home,381436,Diogo Spencer,RM,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,2.0,Liga Portugal,2026-12-07,90
+401885384,21613,Alverca,home,329667,Dawda Camara,F,True,False,True,1.0,0.0,1.0,1.0,0.0,0.0,2.0,,1.0,Liga Portugal,2026-12-07,70
+401885384,21613,Alverca,home,260804,André Vidigal,CF-L,True,False,True,1.0,0.0,4.0,2.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-07,70
+401885384,21613,Alverca,home,314864,Lucas Figueiredo,CF-R,True,False,True,1.0,0.0,2.0,1.0,0.0,0.0,3.0,,2.0,Liga Portugal,2026-12-07,83
+401885384,21613,Alverca,home,380621,Samy Jr. Merheg,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-07,0
+401885384,21613,Alverca,home,349681,Vivaldo Semedo,SUB,False,True,False,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,1.0,Liga Portugal,2026-12-07,20
+401885384,21613,Alverca,home,411399,Vasco Moreira,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,0.0,Liga Portugal,2026-12-07,7
+401885384,21613,Alverca,home,406867,Cédric Nuozzi,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-07,0
+401885384,21613,Alverca,home,359450,Rayan Lucas,SUB,False,True,False,0.0,0.0,0.0,0.0,1.0,0.0,0.0,,0.0,Liga Portugal,2026-12-07,7
+401885384,21613,Alverca,home,379620,Chissumba,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,0.0,Liga Portugal,2026-12-07,7
+401885384,21613,Alverca,home,202442,Jhonatan,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Liga Portugal,2026-12-07,0
+401885384,21613,Alverca,home,417824,Zakaria Kessary,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-07,0
+401885384,21613,Alverca,home,409256,Toni Tamarit,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-07,0
+401885384,21613,Alverca,home,366068,Mofe Jemide,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-07,0
+401885384,21613,Alverca,home,346393,Noah Raveyre,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Liga Portugal,2026-12-07,0
+401885384,21613,Alverca,home,318087,Matheus França,SUB,False,True,False,1.0,0.0,1.0,1.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-07,20
+401885384,3696,Moreirense,away,75433,André Ferreira,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,4.0,Liga Portugal,2026-12-07,90
+401885384,3696,Moreirense,away,219004,Jóbson Maracás,CD-L,True,False,False,0.0,0.0,2.0,1.0,1.0,0.0,3.0,,4.0,Liga Portugal,2026-12-07,90
+401885384,3696,Moreirense,away,381522,Kevyn,CD-R,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,2.0,,4.0,Liga Portugal,2026-12-07,90
+401885384,3696,Moreirense,away,393761,Álvaro Martínez,LB,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,3.0,Liga Portugal,2026-12-07,77
+401885384,3696,Moreirense,away,333090,Dinis Pinto,RB,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,2.0,,4.0,Liga Portugal,2026-12-07,90
+401885384,3696,Moreirense,away,400267,Manuel Mendonça,AM,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,2.0,Liga Portugal,2026-12-07,45
+401885384,3696,Moreirense,away,301820,Guilherme Liberato,LM,True,False,False,0.0,0.0,2.0,0.0,1.0,0.0,2.0,,4.0,Liga Portugal,2026-12-07,90
+401885384,3696,Moreirense,away,314574,Nile John,RM,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,2.0,Liga Portugal,2026-12-07,45
+401885384,3696,Moreirense,away,366820,Leonardo Vonic,F,True,False,True,1.0,0.0,3.0,1.0,0.0,0.0,1.0,,4.0,Liga Portugal,2026-12-07,84
+401885384,3696,Moreirense,away,420165,Tiago Andrade,AM-L,True,False,False,1.0,1.0,1.0,1.0,0.0,0.0,2.0,,4.0,Liga Portugal,2026-12-07,90
+401885384,3696,Moreirense,away,359433,Landerson,AM-R,True,False,True,0.0,0.0,1.0,1.0,0.0,0.0,0.0,,3.0,Liga Portugal,2026-12-07,67
+401885384,3696,Moreirense,away,403154,João Veloso,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-07,0
+401885384,3696,Moreirense,away,343635,Rodri Alonso,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,2.0,Liga Portugal,2026-12-07,45
+401885384,3696,Moreirense,away,382967,Aranha,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Liga Portugal,2026-12-07,0
+401885384,3696,Moreirense,away,3101772,Afonso Vieira,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-07,0
+401885384,3696,Moreirense,away,391113,Songa Chipyoka,SUB,False,True,False,0.0,0.0,2.0,0.0,0.0,0.0,1.0,,1.0,Liga Portugal,2026-12-07,23
+401885384,3696,Moreirense,away,359248,Mateja Stjepanovic,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-07,0
+401885384,3696,Moreirense,away,306836,Alexandre Parsemain,SUB,False,True,False,0.0,1.0,0.0,0.0,0.0,0.0,0.0,,2.0,Liga Portugal,2026-12-07,45
+401885384,3696,Moreirense,away,395893,Leandro Santos,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-07,13
+401885384,3696,Moreirense,away,3141342,Francisco Barbosa Sampaio,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Liga Portugal,2026-12-07,0
+401885384,3696,Moreirense,away,400136,Janderson,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-07,0
+401885384,3696,Moreirense,away,394475,Yan Maranhão,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-07,6
+401878317,258,Hibernian,home,218661,Raphael Sallinger,G,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,0.0,1.0,2.0,Scottish Premiership,2026-12-07,90
+401878317,258,Hibernian,home,338304,Marko Ivezic,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,Scottish Premiership,2026-12-07,90
+401878317,258,Hibernian,home,212372,Jason Kerr,CD-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,2.0,Scottish Premiership,2026-12-07,90
+401878317,258,Hibernian,home,150970,Jordan Obita,LB,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,2.0,,2.0,Scottish Premiership,2026-12-07,90
+401878317,258,Hibernian,home,288580,Josh Mulligan,RB,True,False,True,0.0,0.0,1.0,0.0,1.0,0.0,3.0,,2.0,Scottish Premiership,2026-12-07,90
+401878317,258,Hibernian,home,220683,Jamie McGrath,AM,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,2.0,Scottish Premiership,2026-12-07,90
+401878317,258,Hibernian,home,384068,Jacob Devaney,LM,True,False,True,0.0,0.0,1.0,0.0,1.0,0.0,1.0,,2.0,Scottish Premiership,2026-12-07,74
+401878317,258,Hibernian,home,330824,Miguel Chaiwa,RM,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,2.0,Scottish Premiership,2026-12-07,90
+401878317,258,Hibernian,home,418350,Owen Elding,F,True,False,False,1.0,0.0,2.0,1.0,0.0,0.0,0.0,,2.0,Scottish Premiership,2026-12-07,90
+401878317,258,Hibernian,home,194180,Nicky Cadden,AM-L,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,2.0,Scottish Premiership,2026-12-07,75
+401878317,258,Hibernian,home,145819,Callum Wright,AM-R,True,False,True,0.0,0.0,3.0,2.0,1.0,0.0,3.0,,2.0,Scottish Premiership,2026-12-07,90
+401878317,258,Hibernian,home,146577,Grant Hanley,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Scottish Premiership,2026-12-07,0
+401878317,258,Hibernian,home,3125084,Jackson Thomson,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Scottish Premiership,2026-12-07,0
+401878317,258,Hibernian,home,388133,Zach Bruce,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Scottish Premiership,2026-12-07,1
+401878317,258,Hibernian,home,324615,Azeem Abdulai,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Scottish Premiership,2026-12-07,0
+401878317,258,Hibernian,home,164513,Jordan Smith,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Scottish Premiership,2026-12-07,0
+401878317,258,Hibernian,home,261425,Rabbi Matondo,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Scottish Premiership,2026-12-07,15
+401878317,258,Hibernian,home,260280,Jack Iredale,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Scottish Premiership,2026-12-07,0
+401878317,258,Hibernian,home,4599,Alex Williams,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Scottish Premiership,2026-12-07,1
+401878317,258,Hibernian,home,272137,Thibault Klidje,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,0.0,Scottish Premiership,2026-12-07,16
+401878317,257,Rangers,away,277234,Ivor Pandur,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,Scottish Premiership,2026-12-07,90
+401878317,257,Rangers,away,323129,Tuur Rommens,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Scottish Premiership,2026-12-07,90
+401878317,257,Rangers,away,322732,Emmanuel Fernandez,CD-R,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,1.0,,1.0,Scottish Premiership,2026-12-07,90
+401878317,257,Rangers,away,232289,James Penrice,LB,True,False,False,0.0,0.0,1.0,0.0,0.0,1.0,3.0,,0.0,Scottish Premiership,2026-12-07,77
+401878317,257,Rangers,away,351372,Olwethu Makhanya,RB,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Scottish Premiership,2026-12-07,90
+401878317,257,Rangers,away,388617,Kim Min-Su,AM,True,False,True,0.0,0.0,1.0,1.0,0.0,0.0,1.0,,0.0,Scottish Premiership,2026-12-07,79
+401878317,257,Rangers,away,260027,Nicolas Raskin,LM,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,2.0,,1.0,Scottish Premiership,2026-12-07,90
+401878317,257,Rangers,away,283179,Daniel Neil,RM,True,False,False,0.0,0.0,3.0,0.0,0.0,0.0,1.0,,1.0,Scottish Premiership,2026-12-07,90
+401878317,257,Rangers,away,392280,Ryan Naderi,F,True,False,True,2.0,0.0,2.0,2.0,0.0,0.0,1.0,,0.0,Scottish Premiership,2026-12-07,90
+401878317,257,Rangers,away,340208,Djeidi Gassama,AM-L,True,False,True,0.0,0.0,3.0,0.0,0.0,0.0,1.0,,0.0,Scottish Premiership,2026-12-07,84
+401878317,257,Rangers,away,345115,Badredine Bouanani,AM-R,True,False,True,0.0,0.0,6.0,0.0,0.0,0.0,0.0,,0.0,Scottish Premiership,2026-12-07,84
+401878317,257,Rangers,away,365367,Kosta Nedeljkovic,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Scottish Premiership,2026-12-07,0
+401878317,257,Rangers,away,206581,Ross McCrorie,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Scottish Premiership,2026-12-07,0
+401878317,257,Rangers,away,293872,Tochi Phil Chukwuani,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Scottish Premiership,2026-12-07,6
+401878317,257,Rangers,away,16264,Liam Kelly,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Scottish Premiership,2026-12-07,0
+401878317,257,Rangers,away,326077,Bojan Miovski,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Scottish Premiership,2026-12-07,0
+401878317,257,Rangers,away,212953,Ben Godfrey,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Scottish Premiership,2026-12-07,11
+401878317,257,Rangers,away,405692,Vanja Dragojevic,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Scottish Premiership,2026-12-07,0
+401878317,257,Rangers,away,354979,Kevin Kelsy,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Scottish Premiership,2026-12-07,6
+401878317,257,Rangers,away,368045,Findlay Curtis,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Scottish Premiership,2026-12-07,1
