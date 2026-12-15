@@ -1,81 +1,81 @@
 {
-  "actualizado": "2026-12-10T22:16:33+00:00",
-  "partidos_totales": 38007,
+  "actualizado": "2026-12-15T01:10:13+00:00",
+  "partidos_totales": 38157,
   "equipos_activos": 383,
   "temporadas_descargadas": 6,
-  "ultimo_partido": "2026-12-09",
+  "ultimo_partido": "2026-12-14",
   "cobertura": {
     "2. Bundesliga": {
-      "partidos": 1656,
-      "ultimo": "2026-12-06"
+      "partidos": 1665,
+      "ultimo": "2026-12-13"
     },
     "Bundesliga": {
-      "partidos": 1638,
-      "ultimo": "2026-12-06"
+      "partidos": 1647,
+      "ultimo": "2026-12-13"
     },
     "Championship": {
-      "partidos": 3000,
-      "ultimo": "2026-12-09"
+      "partidos": 3012,
+      "ultimo": "2026-12-13"
     },
     "Eredivisie": {
-      "partidos": 1664,
-      "ultimo": "2026-12-06"
+      "partidos": 1672,
+      "ultimo": "2026-12-13"
     },
     "Jupiler Pro League": {
-      "partidos": 1664,
-      "ultimo": "2026-11-29"
+      "partidos": 1673,
+      "ultimo": "2026-12-13"
     },
     "LaLiga": {
-      "partidos": 2052,
-      "ultimo": "2026-12-07"
+      "partidos": 2062,
+      "ultimo": "2026-12-14"
     },
     "LaLiga Hypermotion": {
-      "partidos": 2497,
-      "ultimo": "2026-12-09"
+      "partidos": 2508,
+      "ultimo": "2026-12-14"
     },
     "League One": {
-      "partidos": 2964,
-      "ultimo": "2026-12-05"
+      "partidos": 2976,
+      "ultimo": "2026-12-12"
     },
     "League Two": {
-      "partidos": 2973,
-      "ultimo": "2026-12-05"
+      "partidos": 2985,
+      "ultimo": "2026-12-12"
     },
     "Liga Portugal": {
-      "partidos": 1646,
-      "ultimo": "2026-12-07"
+      "partidos": 1655,
+      "ultimo": "2026-12-14"
     },
     "Ligue 1": {
-      "partidos": 1795,
-      "ultimo": "2026-12-06"
+      "partidos": 1804,
+      "ultimo": "2026-12-13"
     },
     "Ligue 2": {
-      "partidos": 1876,
-      "ultimo": "2026-12-07"
+      "partidos": 1885,
+      "ultimo": "2026-12-14"
     },
     "Premier League": {
-      "partidos": 2040,
-      "ultimo": "2026-12-06"
+      "partidos": 2050,
+      "ultimo": "2026-12-14"
     },
     "Primera Division": {
-      "partidos": 3325,
+      "partidos": 3313,
       "ultimo": "2026-12-07"
     },
     "Scottish Premiership": {
-      "partidos": 1241,
-      "ultimo": "2026-12-07"
+      "partidos": 1245,
+      "ultimo": "2026-12-13"
     },
     "Serie A": {
-      "partidos": 2040,
-      "ultimo": "2026-12-07"
+      "partidos": 2050,
+      "ultimo": "2026-12-14"
     },
     "Serie B": {
-      "partidos": 2060,
-      "ultimo": "2026-12-09"
+      "partidos": 2070,
+      "ultimo": "2026-12-13"
     },
     "Super Lig": {
-      "partidos": 1876,
-      "ultimo": "2026-12-07"
+      "partidos": 1885,
+      "ultimo": "2026-12-14"
     }
   },
   "aviso_pinnacle": "Desde 23/07/2025 las cuotas de Pinnacle en la fuente son poco fiables y ya no entran en la media de mercado. Usa avgc_* como referencia de cierre."

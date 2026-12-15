@@ -17,7 +17,7 @@ Instituto,Newells Old Boys,4,3.0,0.5,0.75,Ins3-1New;New0-2Ins;New1-1Ins;Ins2-2Ne
 Estudiantes Rio Cuarto,Rosario Central,2,2.5,0.5,0.5,Est1-2Ros;Ros2-0Est
 Estudiantes L.P.,Talleres Cordoba,6,1.17,0.0,0.17,Est1-0Tal;Est1-0Tal;Tal1-0Est;Est0-0Tal;Tal1-1Est
 Argentinos Jrs,Huracan,12,1.5,0.17,0.5,Arg1-1Hur;Hur1-0Arg;Hur1-2Arg;Arg0-0Hur;Arg0-2Hur
-Atl. Tucuman,Banfield,10,1.8,0.2,0.4,Ban0-0Atl;Atl0-3Ban;Ban1-1Atl;Atl1-1Ban;Ban2-2Atl
+Atl. Tucuman,Banfield,9,1.78,0.22,0.44,Ban0-0Atl;Atl0-3Ban;Ban1-1Atl;Atl1-1Ban;Ban2-2Atl
 Boca Juniors,Defensa y Justicia,12,1.92,0.42,0.25,Def2-2Boc;Boc4-0Def;Def2-1Boc;Def0-4Boc;Boc1-0Def
 Sarmiento Junin,Tigre,7,1.29,0.14,0.14,Sar2-0Tig;Tig0-0Sar;Sar0-0Tig;Sar1-0Tig;Tig1-0Sar
 Gimnasia Mendoza,Ind. Rivadavia,2,4.0,0.5,1.0,Ind5-1Gim;Gim1-1Ind
@@ -84,7 +84,7 @@ Ind. Rivadavia,Rosario Central,4,2.5,0.25,0.25,Ros1-0Ind;Ind1-1Ros;Ind2-0Ros;Ros
 Barracas Central,Huracan,10,1.5,0.1,0.3,Bar0-2Hur;Hur0-1Bar;Bar1-1Hur;Hur0-0Bar;Bar2-0Hur
 Central Cordoba,Estudiantes L.P.,14,3.14,0.57,0.57,Est3-2Cen;Cen2-0Est;Cen0-1Est;Est5-0Cen;Cen2-2Est
 Banfield,Tigre,7,1.57,0.29,0.29,Ban0-1Tig;Tig1-0Ban;Ban1-0Tig;Ban1-0Tig;Tig1-2Ban
-Defensa y Justicia,Union de Santa Fe,13,2.0,0.38,0.31,Def0-0Uni;Def0-0Uni;Uni3-0Def;Def2-0Uni;Uni0-2Def
+Defensa y Justicia,Union de Santa Fe,12,1.83,0.33,0.25,Def0-0Uni;Def0-0Uni;Uni3-0Def;Def2-0Uni;Uni0-2Def
 Boca Juniors,Instituto,4,2.75,0.5,0.5,Boc2-3Ins;Ins0-0Boc;Boc2-0Ins;Ins2-2Boc
 Atl. Tucuman,Gimnasia L.P.,13,1.92,0.23,0.31,Gim1-0Atl;Atl0-1Gim;Gim1-0Atl;Atl1-0Gim;Gim1-1Atl
 Aldosivi,Sarmiento Junin,6,3.0,0.67,0.5,Ald1-2Sar;Ald2-2Sar;Sar2-0Ald;Sar2-0Ald;Ald1-3Sar
@@ -143,14 +143,14 @@ Newells Old Boys,Rosario Central,12,1.5,0.17,0.25,Ros1-0New;New1-2Ros;Ros1-0New;
 Boca Juniors,Gimnasia Mendoza,2,3.0,0.5,1.0,Boc1-1Gim;Gim2-2Boc
 Gimnasia L.P.,Tigre,5,2.4,0.4,0.8,Gim0-1Tig;Gim1-1Tig;Tig1-1Gim;Tig2-2Gim;Gim2-1Tig
 Aldosivi,Banfield,7,2.14,0.29,0.43,Ald0-1Ban;Ald2-1Ban;Ban0-1Ald;Ban2-0Ald;Ald3-1Ban
-San Lorenzo,Talleres Cordoba,10,1.4,0.1,0.2,San2-0Tal;San1-0Tal;Tal1-2San;Tal0-0San;San1-0Tal
+San Lorenzo,Talleres Cordoba,9,1.33,0.11,0.22,San2-0Tal;San1-0Tal;Tal1-2San;Tal0-0San;San1-0Tal
 Estudiantes Rio Cuarto,Sarmiento Junin,2,1.5,0.0,0.0,Sar1-0Est;Est0-2Sar
 Belgrano,Huracan,6,2.33,0.33,0.5,Hur1-0Bel;Bel1-1Hur;Hur0-3Bel;Hur3-1Bel;Bel1-1Hur
 Dep. Riestra,Platense,5,1.0,0.0,0.4,Pla0-0Dep;Dep1-0Pla;Pla1-1Dep;Dep0-0Pla;Pla1-1Dep
 Barracas Central,Tigre,8,1.62,0.25,0.38,Bar0-0Tig;Bar1-0Tig;Tig2-2Bar;Bar2-1Tig;Tig0-0Bar
 Instituto,San Lorenzo,6,1.5,0.0,0.17,Ins2-0San;Ins0-1San;San1-0Ins;San1-1Ins;Ins1-0San
 Ind. Rivadavia,Racing Club,5,2.4,0.6,0.8,Rac2-1Ind;Ind2-1Rac;Rac0-0Ind;Rac1-1Ind;Ind3-1Rac
-Estudiantes L.P.,Newells Old Boys,11,2.36,0.27,0.36,New1-4Est;Est1-1New;New1-1Est;New0-2Est;Est0-0New
+Estudiantes L.P.,Newells Old Boys,10,2.5,0.3,0.4,New1-4Est;Est1-1New;New1-1Est;New0-2Est;Est0-0New
 Defensa y Justicia,Platense,11,1.64,0.36,0.36,Def1-3Pla;Pla0-1Def;Def1-2Pla;Pla0-0Def;Def1-0Pla
 Atl. Tucuman,Belgrano,4,2.75,0.5,0.5,Bel1-0Atl;Atl2-4Bel;Bel3-1Atl;Atl0-0Bel
 Gimnasia Mendoza,Independiente,2,2.5,0.5,0.5,Gim1-1Ind;Ind0-3Gim
@@ -182,7 +182,7 @@ Central Cordoba,Instituto,4,2.0,0.25,0.25,Ins0-2Cen;Cen2-1Ins;Ins2-0Cen;Cen0-1In
 Atl. Tucuman,Estudiantes Rio Cuarto,2,2.5,0.5,0.0,Atl4-0Est;Est0-1Atl
 Independiente,Lanus,10,1.9,0.1,0.4,Lan0-2Ind;Lan1-1Ind;Ind0-2Lan;Ind2-0Lan;Lan1-3Ind
 Defensa y Justicia,Velez Sarsfield,7,1.57,0.14,0.57,Def1-1Vel;Def0-0Vel;Vel3-0Def;Def1-1Vel;Vel1-1Def
-Argentinos Jrs,River Plate,11,2.64,0.45,0.45,Arg3-2Riv;Riv1-1Arg;Arg1-0Riv;Arg1-0Riv;Riv2-0Arg
+Argentinos Jrs,River Plate,10,2.7,0.5,0.4,Arg3-2Riv;Riv1-1Arg;Arg1-0Riv;Arg1-0Riv;Riv2-0Arg
 Boca Juniors,Platense,8,2.25,0.5,0.62,Boc3-1Pla;Pla0-0Boc;Pla1-0Boc;Boc0-0Pla;Pla1-1Boc
 Huracan,Sarmiento Junin,7,2.14,0.43,0.29,Hur4-1Sar;Sar0-0Hur;Hur3-1Sar;Hur1-0Sar;Sar2-0Hur
 Belgrano,Ind. Rivadavia,5,1.6,0.2,0.0,Bel0-2Ind;Bel0-3Ind;Ind0-0Bel;Ind0-1Bel;Bel2-0Ind
@@ -374,7 +374,7 @@ Godoy Cruz,Rosario Central,8,2.38,0.5,0.62,Ros1-0God;Ros1-0God;God1-1Ros;God0-3R
 Gimnasia L.P.,Instituto,6,2.5,0.5,0.5,Ins1-1Gim;Gim1-3Ins;Ins2-1Gim;Ins3-0Gim;Gim0-1Ins
 Aldosivi,Central Cordoba,6,1.17,0.33,0.17,Cen0-0Ald;Ald0-0Cen;Ald0-3Cen;Cen1-0Ald;Ald0-0Cen
 Huracan,Platense,6,2.17,0.17,0.33,Hur2-0Pla;Pla0-1Hur;Hur1-1Pla;Hur1-0Pla;Hur0-1Pla
-Huracan,Independiente,10,1.8,0.3,0.3,Ind1-0Hur;Ind1-0Hur;Hur0-0Ind;Hur1-0Ind;Ind0-0Hur
+Huracan,Independiente,9,1.44,0.22,0.22,Ind1-0Hur;Ind1-0Hur;Hur0-0Ind;Hur1-0Ind;Ind0-0Hur
 Argentinos Jrs,San Lorenzo,7,1.57,0.0,0.43,Arg1-1San;Arg0-1San;San0-2Arg;Arg1-0San;Arg1-1San
 San Lorenzo,Tigre,6,1.67,0.17,0.33,Tig2-0San;Tig0-0San;San2-0Tig;San0-1Tig;San2-1Tig
 Platense,Racing Club,9,1.56,0.22,0.22,Pla3-0Rac;Rac1-2Pla;Pla0-0Rac;Rac1-1Pla;Rac0-1Pla
@@ -402,7 +402,7 @@ Barracas Central,San Lorenzo,3,1.67,0.33,0.33,Bar2-1San;Bar1-0San;San1-0Bar
 Godoy Cruz,Newells Old Boys,7,2.57,0.43,0.43,New1-2God;New2-0God;New0-2God;God1-1New;God2-0New
 Belgrano,Platense,4,1.75,0.25,0.25,Pla1-0Bel;Bel3-0Pla;Pla1-1Bel;Bel0-1Pla
 Defensa y Justicia,Rosario Central,5,2.4,0.8,0.4,Ros3-0Def;Def3-0Ros;Ros0-0Def;Ros2-1Def;Def2-1Ros
-Racing Club,Velez Sarsfield,6,1.5,0.33,0.33,Vel0-0Rac;Vel0-0Rac;Rac2-0Vel;Rac2-1Vel;Vel1-0Rac
+Racing Club,Velez Sarsfield,5,1.2,0.2,0.2,Vel0-0Rac;Vel0-0Rac;Rac2-0Vel;Rac2-1Vel;Vel1-0Rac
 Independiente,Tigre,4,2.5,0.5,1.0,Ind1-1Tig;Tig2-1Ind;Ind2-1Tig;Tig1-1Ind
 Godoy Cruz,Huracan,5,1.6,0.2,0.6,God1-1Hur;Hur1-3God;Hur0-0God;Hur0-0God;God1-1Hur
 Banfield,San Lorenzo,7,2.14,0.43,0.71,San1-1Ban;Ban0-0San;Ban1-1San;Ban1-2San;San2-1Ban
@@ -414,7 +414,7 @@ Barracas Central,Instituto,4,2.25,0.5,0.25,Bar3-0Ins;Ins0-0Bar;Bar3-2Ins;Ins0-1B
 Godoy Cruz,Union de Santa Fe,6,1.67,0.5,0.5,Uni2-1God;God0-0Uni;Uni0-0God;God0-0Uni;Uni3-1God
 Belgrano,Independiente,2,2.0,0.0,0.5,Ind2-0Bel;Bel1-1Ind
 Banfield,Instituto,4,2.0,0.25,0.5,Ins1-1Ban;Ins0-1Ban;Ban0-2Ins;Ban1-2Ins
-Central Cordoba,Godoy Cruz,9,1.56,0.11,0.22,Cen3-0God;Cen0-2God;God1-0Cen;Cen0-2God;God1-1Cen
+Central Cordoba,Godoy Cruz,8,1.5,0.12,0.12,Cen3-0God;Cen0-2God;God1-0Cen;Cen0-2God;God1-1Cen
 Ind. Rivadavia,Velez Sarsfield,2,2.5,0.5,0.0,Ind0-1Vel;Vel4-0Ind
 Barracas Central,Velez Sarsfield,6,1.83,0.17,0.33,Vel1-0Bar;Vel0-0Bar;Vel1-0Bar;Bar1-1Vel;Bar0-5Vel
 Newells Old Boys,River Plate,5,2.6,0.4,0.4,New1-4Riv;New0-2Riv;Riv4-1New;New0-1Riv;Riv0-0New
@@ -444,5 +444,5 @@ Aldosivi,Talleres Cordoba,2,3.0,0.5,0.5,Tal2-0Ald;Ald1-3Tal
 Aldosivi,Independiente,3,2.0,0.33,0.33,Ald1-0Ind;Ind1-1Ald;Ind3-0Ald
 Aldosivi,Velez Sarsfield,3,4.0,0.67,0.67,Vel3-2Ald;Vel2-0Ald;Ald3-2Vel
 Aldosivi,Godoy Cruz,4,3.0,0.5,0.5,Ald1-2God;Ald1-4God;God0-2Ald;God2-0Ald
-Aldosivi,Lanus,4,3.0,0.75,0.75,Ald1-2Lan;Ald2-3Lan;Lan1-2Ald;Lan0-1Ald
+Aldosivi,Lanus,3,3.0,0.67,0.67,Ald2-3Lan;Lan1-2Ald;Lan0-1Ald
 Aldosivi,Platense,3,1.0,0.0,0.0,Pla0-2Ald;Pla0-1Ald;Ald0-0Pla
