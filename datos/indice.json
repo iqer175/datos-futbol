@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-15T01:10:19+00:00",
+  "generado": "2026-12-16T02:07:30+00:00",
   "ultimo_partido": "2026-12-14",
   "parametros": {
     "half_life_dias": 180.0,
@@ -70,7 +70,7 @@
     "h2h/seriea.csv": 17.8,
     "h2h/serieb.csv": 16.3,
     "h2h/turquia.csv": 12.3,
-    "cierres/argentina.csv": 39.9,
+    "cierres/argentina.csv": 40.0,
     "cierres/belgica.csv": 13.2,
     "cierres/bundesliga.csv": 12.3,
     "cierres/bundesliga2.csv": 14.0,

@@ -121789,3 +121789,146 @@ espn_id,equipo_id,equipo,lado,jugador_id,jugador,posicion,titular,entro,salio,go
 401888228,1895,Besiktas,away,318534,Ernest Poku,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Super Lig,2026-12-14,0
 401888228,1895,Besiktas,away,323975,Fabio Miretti,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Super Lig,2026-12-14,33
 401888228,1895,Besiktas,away,278790,Dogan Alemdar,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Super Lig,2026-12-14,0
+401880825,397,Barnsley,home,298520,Cieran Slicker,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,League One,2026-12-15,90
+401880825,397,Barnsley,home,324687,Connor O'Riordan,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,League One,2026-12-15,90
+401880825,397,Barnsley,home,328491,Isaac Smith,CD-R,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,2.0,,1.0,League One,2026-12-15,90
+401880825,397,Barnsley,home,284030,Jubril Adesope Okedina,LB,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,1.0,League One,2026-12-15,90
+401880825,397,Barnsley,home,331062,Sam Gale,RB,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,90
+401880825,397,Barnsley,home,367458,Vimal Yoganathan,AM,True,False,True,0.0,1.0,5.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,79
+401880825,397,Barnsley,home,20016,Patrick Kelly,LM,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,90
+401880825,397,Barnsley,home,199824,Cameron McGeehan,RM,True,False,False,0.0,0.0,2.0,1.0,0.0,0.0,2.0,,1.0,League One,2026-12-15,90
+401880825,397,Barnsley,home,362491,Ben Touré,F,True,False,True,1.0,0.0,2.0,1.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,79
+401880825,397,Barnsley,home,374095,Rylan Brownlie,AM-L,True,False,True,0.0,0.0,3.0,0.0,0.0,0.0,2.0,,1.0,League One,2026-12-15,79
+401880825,397,Barnsley,home,389683,Luke Alker,AM-R,True,False,True,0.0,0.0,2.0,0.0,0.0,0.0,1.0,,1.0,League One,2026-12-15,74
+401880825,397,Barnsley,home,367457,Jonathan Bland,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,0
+401880825,397,Barnsley,home,284355,Luca Connell,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,11
+401880825,397,Barnsley,home,395189,Callum Hudson,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,0
+401880825,397,Barnsley,home,325134,Mackenzie Kirk,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,11
+401880825,397,Barnsley,home,336928,Clayton Taylor,SUB,False,True,False,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,11
+401880825,397,Barnsley,home,332529,Reyes Cleary,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,16
+401880825,397,Barnsley,home,381545,Rogan Ravenhill,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,League One,2026-12-15,0
+401880825,390,Milton Keynes Dons,away,403300,Ibrahim Fullah,,False,True,False,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,20
+401880825,390,Milton Keynes Dons,away,349087,Sebastian Stacey,,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,0
+401880825,390,Milton Keynes Dons,away,214546,Gethin Jones,,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,29
+401880825,390,Milton Keynes Dons,away,194129,Daniel Barlaser,,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,6
+401880825,390,Milton Keynes Dons,away,259479,Cohen Bramall,,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,45
+401880825,390,Milton Keynes Dons,away,194117,Daniel Crowley,,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,0
+401880825,390,Milton Keynes Dons,away,147130,Curtis Nelson,,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,45
+401880825,390,Milton Keynes Dons,away,291269,William Dennis,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,League One,2026-12-15,90
+401880825,390,Milton Keynes Dons,away,223588,Charlie Goode,CD,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,2.0,,1.0,League One,2026-12-15,90
+401880825,390,Milton Keynes Dons,away,306823,Jack Sanders,CD-L,True,False,True,1.0,0.0,1.0,1.0,1.0,0.0,1.0,,1.0,League One,2026-12-15,70
+401880825,390,Milton Keynes Dons,away,270591,Marvin Ekpiteta,CD-R,True,False,True,0.0,0.0,0.0,0.0,1.0,0.0,2.0,,1.0,League One,2026-12-15,45
+401880825,390,Milton Keynes Dons,away,223831,Ryan Wintle,SW,True,False,False,0.0,1.0,1.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,90
+401880825,390,Milton Keynes Dons,away,175003,Alex Gilbey,CM-L,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,84
+401880825,390,Milton Keynes Dons,away,260289,Ben Wiles,CM-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,90
+401880825,390,Milton Keynes Dons,away,328017,Elijah Campbell,LM,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,League One,2026-12-15,45
+401880825,390,Milton Keynes Dons,away,251076,Ryan Barnett,RM,True,False,True,0.0,0.0,1.0,1.0,0.0,0.0,1.0,,1.0,League One,2026-12-15,61
+401880825,390,Milton Keynes Dons,away,212351,Aaron Collins,CF-L,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,90
+401880825,390,Milton Keynes Dons,away,176834,Callum Paterson,CF-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,League One,2026-12-15,90
+401880836,279,Doncaster Rovers,home,366485,Tommy Simkin,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,5.0,0.0,League One,2026-12-15,90
+401880836,279,Doncaster Rovers,home,169615,Matty Pearson,CD,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,0.0,League One,2026-12-15,90
+401880836,279,Doncaster Rovers,home,153078,James Husband,CD-L,True,False,True,0.0,0.0,5.0,1.0,1.0,0.0,3.0,,0.0,League One,2026-12-15,89
+401880836,279,Doncaster Rovers,home,321899,Sean Grehan,CD-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,0.0,League One,2026-12-15,90
+401880836,279,Doncaster Rovers,home,263123,Owen Bailey,CM-L,True,False,False,0.0,0.0,4.0,1.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,90
+401880836,279,Doncaster Rovers,home,284070,Robbie Gotts,CM-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,0.0,League One,2026-12-15,90
+401880836,279,Doncaster Rovers,home,221992,Jack Senior,LM,True,False,False,1.0,0.0,2.0,1.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,90
+401880836,279,Doncaster Rovers,home,218567,Jamie Sterry,RM,True,False,False,0.0,0.0,1.0,0.0,1.0,0.0,1.0,,0.0,League One,2026-12-15,90
+401880836,279,Doncaster Rovers,home,241085,Brandon Hanlan,F,True,False,True,0.0,0.0,1.0,1.0,0.0,0.0,2.0,,0.0,League One,2026-12-15,80
+401880836,279,Doncaster Rovers,home,251432,Alfie May,CF-L,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,79
+401880836,279,Doncaster Rovers,home,326244,Tommi O'Reilly,CF-R,True,False,True,0.0,0.0,1.0,0.0,1.0,0.0,1.0,,0.0,League One,2026-12-15,66
+401880836,279,Doncaster Rovers,home,164088,Neill Byrne,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,1
+401880836,279,Doncaster Rovers,home,167865,Jordan Thomas,SUB,False,True,False,0.0,1.0,1.0,0.0,0.0,0.0,1.0,,0.0,League One,2026-12-15,24
+401880836,279,Doncaster Rovers,home,338401,Joshua Clarke,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,League One,2026-12-15,0
+401880836,279,Doncaster Rovers,home,367504,Leon Ayinde,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,11
+401880836,279,Doncaster Rovers,home,354016,Bayley Mccann,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,0
+401880836,279,Doncaster Rovers,home,263140,Isaac Hutchinson,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,0
+401880836,279,Doncaster Rovers,home,5527,James Collins,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,10
+401880836,311,Oxford United,away,246933,Jamie Cumming,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0,League One,2026-12-15,90
+401880836,311,Oxford United,away,269461,Ciaron Brown,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,90
+401880836,311,Oxford United,away,18973,Sam Long,CD-R,True,False,False,0.0,0.0,1.0,1.0,1.0,0.0,2.0,,1.0,League One,2026-12-15,90
+401880836,311,Oxford United,away,341407,Brodie Spencer,LB,True,False,True,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,1.0,League One,2026-12-15,75
+401880836,311,Oxford United,away,277039,Peter Kioso,RB,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,1.0,League One,2026-12-15,90
+401880836,311,Oxford United,away,276899,Louie Sibley,AM,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,1.0,League One,2026-12-15,90
+401880836,311,Oxford United,away,367694,Kai Andrews,LM,True,False,True,0.0,0.0,1.0,1.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,66
+401880836,311,Oxford United,away,196686,Cameron Brannagan,RM,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,90
+401880836,311,Oxford United,away,311183,Gatlin O'Donkor,F,True,False,True,0.0,0.0,1.0,0.0,1.0,0.0,3.0,,0.0,League One,2026-12-15,66
+401880836,311,Oxford United,away,320328,Aidomo Emakhu,AM-L,True,False,True,0.0,0.0,2.0,1.0,1.0,0.0,3.0,,1.0,League One,2026-12-15,71
+401880836,311,Oxford United,away,380307,Luka Lynch,AM-R,True,False,True,0.0,0.0,3.0,1.0,0.0,0.0,2.0,,1.0,League One,2026-12-15,71
+401880836,311,Oxford United,away,68601,Mark Harris,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,24
+401880836,311,Oxford United,away,270477,Se-Jin Jeon,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,19
+401880836,311,Oxford United,away,418444,Mo Missanga,SUB,False,True,False,0.0,0.0,2.0,1.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,19
+401880836,311,Oxford United,away,179466,Greg Leigh,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,15
+401880836,311,Oxford United,away,75836,Simon Eastwood,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,League One,2026-12-15,0
+401880836,311,Oxford United,away,293339,Tyler Goodrham,SUB,False,True,False,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,1.0,League One,2026-12-15,24
+401880836,311,Oxford United,away,330222,James Golding,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,0
+401880818,342,Peterborough United,home,207804,Alex Bass,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,4.0,League One,2026-12-15,90
+401880818,342,Peterborough United,home,395774,Lucca Mendonça,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,4.0,League One,2026-12-15,90
+401880818,342,Peterborough United,home,318358,Josh Feeney,CD-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,4.0,League One,2026-12-15,90
+401880818,342,Peterborough United,home,381475,Harrison Jones,LB,True,False,False,0.0,0.0,1.0,1.0,0.0,0.0,2.0,,4.0,League One,2026-12-15,90
+401880818,342,Peterborough United,home,369491,James Dornelly,RB,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,League One,2026-12-15,45
+401880818,342,Peterborough United,home,309689,Chris Conn-Clarke,AM,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,League One,2026-12-15,45
+401880818,342,Peterborough United,home,336358,Brandon Khela,LM,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,34
+401880818,342,Peterborough United,home,374147,Harry Ashfield,RM,True,False,False,0.0,0.0,2.0,0.0,1.0,0.0,2.0,,4.0,League One,2026-12-15,90
+401880818,342,Peterborough United,home,345631,Harry Leonard,F,True,False,False,0.0,0.0,1.0,1.0,0.0,0.0,1.0,,4.0,League One,2026-12-15,90
+401880818,342,Peterborough United,home,306855,Owura Edwards,AM-L,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,League One,2026-12-15,45
+401880818,342,Peterborough United,home,403191,Bolu Shofowoke,AM-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,4.0,League One,2026-12-15,90
+401880818,342,Peterborough United,home,327991,Collin Andeng-Ndi,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,League One,2026-12-15,0
+401880818,342,Peterborough United,home,357243,Ben Woods,SUB,False,True,False,1.0,0.0,1.0,1.0,0.0,0.0,1.0,,2.0,League One,2026-12-15,45
+401880818,342,Peterborough United,home,303686,Liam Kelly,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,0
+401880818,342,Peterborough United,home,378639,Evan Weir,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,3.0,League One,2026-12-15,56
+401880818,342,Peterborough United,home,325538,Declan Frith,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,2.0,League One,2026-12-15,45
+401880818,342,Peterborough United,home,390067,Vernon Masara,SUB,False,True,False,0.0,1.0,0.0,0.0,0.0,0.0,0.0,,2.0,League One,2026-12-15,45
+401880818,342,Peterborough United,home,347286,David Okagbue,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,0
+401880818,340,Notts County,away,131819,James Belshaw,G,True,False,False,0.0,1.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,League One,2026-12-15,90
+401880818,340,Notts County,away,330601,Lucas Ness,CD,True,False,False,1.0,0.0,1.0,1.0,0.0,0.0,2.0,,1.0,League One,2026-12-15,90
+401880818,340,Notts County,away,241450,Jacob Bedeau,CD-L,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,90
+401880818,340,Notts County,away,241041,James Gibbons,CD-R,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,1.0,League One,2026-12-15,90
+401880818,340,Notts County,away,271178,Scott Robertson,CM-L,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,77
+401880818,340,Notts County,away,251626,Max Sanders,CM-R,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,2.0,,1.0,League One,2026-12-15,76
+401880818,340,Notts County,away,349102,Ishé Samuels-Smith,LM,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,90
+401880818,340,Notts County,away,264269,Nicholas Tsaroulla,RM,True,False,True,0.0,0.0,3.0,2.0,0.0,0.0,0.0,,1.0,League One,2026-12-15,68
+401880818,340,Notts County,away,346474,Luka Smyth,F,True,False,True,0.0,1.0,3.0,0.0,0.0,0.0,2.0,,1.0,League One,2026-12-15,76
+401880818,340,Notts County,away,116200,Conor Grant,CF-L,True,False,False,2.0,1.0,2.0,2.0,0.0,0.0,1.0,,1.0,League One,2026-12-15,90
+401880818,340,Notts County,away,377956,Rory Finneran,CF-R,True,False,True,0.0,1.0,0.0,0.0,1.0,0.0,1.0,,1.0,League One,2026-12-15,68
+401880818,340,Notts County,away,234128,Maziar Kouhyar,SUB,False,True,False,1.0,0.0,1.0,1.0,1.0,0.0,1.0,,0.0,League One,2026-12-15,22
+401880818,340,Notts County,away,350352,Matthew Baker,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,0
+401880818,340,Notts County,away,371700,Hindolo Mustapha,SUB,False,True,False,0.0,0.0,1.0,1.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,22
+401880818,340,Notts County,away,335872,Daniel Kanu,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,0
+401880818,340,Notts County,away,158188,Jack Evans,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,13
+401880818,340,Notts County,away,233982,Lee Ndlovu,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,14
+401880818,340,Notts County,away,190529,Dean Campbell,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-15,14
+401881345,339,Colchester United,home,328465,Thimothee Lo-Tutala,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,1.0,League Two,2026-12-15,90
+401881345,339,Colchester United,home,323211,Frankie Terry,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,League Two,2026-12-15,90
+401881345,339,Colchester United,home,266425,Jack Tucker,CD-R,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,1.0,League Two,2026-12-15,90
+401881345,339,Colchester United,home,191342,Rob Hunt,LB,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,League Two,2026-12-15,90
+401881345,339,Colchester United,home,214771,Kane Vincent-Young,RB,True,False,False,0.0,1.0,1.0,1.0,0.0,0.0,0.0,,1.0,League Two,2026-12-15,90
+401881345,339,Colchester United,home,128524,Jack Payne,AM,True,False,True,1.0,0.0,2.0,1.0,0.0,0.0,1.0,,1.0,League Two,2026-12-15,90
+401881345,339,Colchester United,home,201358,Teddy Bishop,LM,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League Two,2026-12-15,8
+401881345,339,Colchester United,home,366241,Ben Perry,RM,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,League Two,2026-12-15,90
+401881345,339,Colchester United,home,402711,Kien Connolly,F,True,False,True,1.0,0.0,1.0,1.0,0.0,0.0,1.0,,0.0,League Two,2026-12-15,83
+401881345,339,Colchester United,home,208651,Harry Anderson,AM-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,1.0,League Two,2026-12-15,90
+401881345,339,Colchester United,home,408883,Moses Sesay,AM-R,True,False,False,0.0,0.0,1.0,1.0,0.0,0.0,1.0,,1.0,League Two,2026-12-15,90
+401881345,339,Colchester United,home,392190,Kurainashe Musanhi,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League Two,2026-12-15,0
+401881345,339,Colchester United,home,294341,Adrian Akande,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,League Two,2026-12-15,7
+401881345,339,Colchester United,home,388538,Milton Oni,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,League Two,2026-12-15,82
+401881345,339,Colchester United,home,362136,Makise Evans,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League Two,2026-12-15,0
+401881345,339,Colchester United,home,348267,Jaden Williams,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League Two,2026-12-15,1
+401881345,339,Colchester United,home,307174,Tom Smith,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,League Two,2026-12-15,0
+401881345,348,Port Vale,away,191579,Marko Marosi,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,2.0,2.0,League Two,2026-12-15,90
+401881345,348,Port Vale,away,279764,Jasper Moon,CD,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,2.0,League Two,2026-12-15,71
+401881345,348,Port Vale,away,291105,Connor Hall,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,League Two,2026-12-15,90
+401881345,348,Port Vale,away,183326,Cameron Humphreys,CD-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,2.0,League Two,2026-12-15,90
+401881345,348,Port Vale,away,198823,Kyle Dempsey,CM-L,True,False,False,0.0,0.0,1.0,1.0,0.0,0.0,1.0,,2.0,League Two,2026-12-15,90
+401881345,348,Port Vale,away,213542,George Hall,CM-R,True,False,False,0.0,1.0,2.0,0.0,0.0,0.0,1.0,,2.0,League Two,2026-12-15,90
+401881345,348,Port Vale,away,207593,George Byers,AM,True,False,True,0.0,0.0,4.0,1.0,0.0,0.0,0.0,,2.0,League Two,2026-12-15,75
+401881345,348,Port Vale,away,306288,Jaheim Headley,LM,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,4.0,,2.0,League Two,2026-12-15,90
+401881345,348,Port Vale,away,296396,Jordan Lawrence-Gabriel,RM,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,2.0,League Two,2026-12-15,75
+401881345,348,Port Vale,away,152754,Onel Hernández,CF-L,True,False,True,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,2.0,League Two,2026-12-15,83
+401881345,348,Port Vale,away,408330,Oliver Lynch,CF-R,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,2.0,League Two,2026-12-15,76
+401881345,348,Port Vale,away,302490,Ben Garrity,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,0.0,League Two,2026-12-15,15
+401881345,348,Port Vale,away,371434,Keyrol Figueroa,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,0.0,League Two,2026-12-15,14
+401881345,348,Port Vale,away,308019,Jackson Smith,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,League Two,2026-12-15,0
+401881345,348,Port Vale,away,352823,Rhys Walters,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League Two,2026-12-15,7
+401881345,348,Port Vale,away,366322,Maleace Asamoah,SUB,False,True,False,1.0,0.0,1.0,1.0,1.0,0.0,1.0,,0.0,League Two,2026-12-15,15
+401881345,348,Port Vale,away,182563,Aaron McGowan,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League Two,2026-12-15,0
+401881345,348,Port Vale,away,191340,Liam Gordon,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,League Two,2026-12-15,19
