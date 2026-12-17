@@ -1,6 +1,6 @@
 {
-  "generado": "2026-12-16T02:07:30+00:00",
-  "ultimo_partido": "2026-12-14",
+  "generado": "2026-12-17T12:43:46+00:00",
+  "ultimo_partido": "2026-12-15",
   "parametros": {
     "half_life_dias": 180.0,
     "k_shrink": 6.0,
@@ -28,7 +28,7 @@
   },
   "archivos": {
     "agregados/arbitros.csv": 3.2,
-    "agregados/arbitros_factor.csv": 41.8,
+    "agregados/arbitros_factor.csv": 41.9,
     "agregados/asistencias_coef.json": 1.0,
     "agregados/equipos_argentina.csv": 3.7,
     "agregados/equipos_belgica.csv": 3.2,
@@ -37,7 +37,7 @@
     "agregados/equipos_championship.csv": 5.4,
     "agregados/equipos_eredivisie.csv": 3.1,
     "agregados/equipos_escocia.csv": 2.0,
-    "agregados/equipos_laliga.csv": 3.5,
+    "agregados/equipos_laliga.csv": 3.4,
     "agregados/equipos_laliga2.csv": 5.4,
     "agregados/equipos_leagueone.csv": 6.0,
     "agregados/equipos_leaguetwo.csv": 5.4,
@@ -79,8 +79,8 @@
     "cierres/escocia.csv": 10.9,
     "cierres/laliga.csv": 16.4,
     "cierres/laliga2.csv": 19.8,
-    "cierres/leagueone.csv": 22.4,
-    "cierres/leaguetwo.csv": 23.3,
+    "cierres/leagueone.csv": 22.8,
+    "cierres/leaguetwo.csv": 23.4,
     "cierres/ligue1.csv": 12.5,
     "cierres/ligue2.csv": 13.5,
     "cierres/portugal.csv": 13.0,

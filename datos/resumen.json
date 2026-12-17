@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-16T02:07:24+00:00",
-  "partidos_totales": 38158,
+  "actualizado": "2026-12-17T12:43:39+00:00",
+  "partidos_totales": 38162,
   "equipos_activos": 383,
   "temporadas_descargadas": 6,
-  "ultimo_partido": "2026-12-14",
+  "ultimo_partido": "2026-12-15",
   "cobertura": {
     "2. Bundesliga": {
       "partidos": 1665,
@@ -34,12 +34,12 @@
       "ultimo": "2026-12-14"
     },
     "League One": {
-      "partidos": 2976,
-      "ultimo": "2026-12-12"
+      "partidos": 2979,
+      "ultimo": "2026-12-15"
     },
     "League Two": {
-      "partidos": 2985,
-      "ultimo": "2026-12-12"
+      "partidos": 2986,
+      "ultimo": "2026-12-15"
     },
     "Liga Portugal": {
       "partidos": 1655,
