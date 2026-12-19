@@ -1,11 +1,12 @@
 # Alertas de alineaciones
 
-Actualizado 2026-12-19 15:14 UTC. Habitual = titular en 4 de sus últimos 5 partidos de liga.
+Actualizado 2026-12-19 19:07 UTC. Habitual = titular en 4 de sus últimos 5 partidos de liga.
 
 > No es una señal de apuesta demostrada. Si falta alguien importante, mira si la cuota de bet365 ya se ha movido; si apuestas, apúntalo en `bitacora.csv` para medir el CLV.
 
 Gravedad: ALTA = portero o peso ofensivo >= 18 % (media de su parte en tiros y en goles+asistencias del equipo en sus últimos 10 partidos); MEDIA >= 8 %; BAJA el resto. Los defensas salen casi siempre BAJA porque su importancia no se ve en tiros ni goles.
 
+- **[MEDIA] Barcelona - Sociedad** (LaLiga, 2026-12-19 20:00 UTC) — Sociedad: faltan Carlos Soler (CM-L, titular 4/5, 8 % tiros, 11 % G+A) [MEDIA]
 - **[MEDIA] Valencia - Espanol** (LaLiga, 2026-12-19 15:15 UTC) — Valencia: faltan Pepelu (CM-L, titular 4/5, 8 % tiros, 17 % G+A) [MEDIA]; Arnau Martínez (RB, titular 4/5, 4 % tiros, 0 % G+A) [BAJA]
 - **[BAJA] Valencia - Espanol** (LaLiga, 2026-12-19 15:15 UTC) — Espanol: faltan Alejandro Santiago (RM, titular 5/5, 5 % tiros, 0 % G+A) [BAJA]
 - **[ALTA] Levante - Santander** (LaLiga, 2026-11-27 20:00 UTC) — Levante: faltan Roger Brugué (RM, titular 5/5, 18 % tiros, 33 % G+A) [ALTA]; Jeremy Toljan (RB, titular 4/5, 3 % tiros, 8 % G+A) [BAJA]; Ifeanyi Ndukwe (CD-L, titular 4/5, 2 % tiros, 8 % G+A) [BAJA]
