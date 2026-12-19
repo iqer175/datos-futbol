@@ -9,3 +9,5 @@ espn_id,detectado_utc,liga,inicio_utc,local,visitante,equipo,lado,partidos_histo
 401882791,2026-11-27T19:13+00:00,LaLiga,2026-11-27T20:00Z,Levante,Santander,Santander,away,5,9,0,,,0.0,,False
 401882793,2026-11-28T17:51+00:00,LaLiga,2026-11-28T17:30Z,Elche,Ath Madrid,Elche,home,5,10,0,,,0,,False
 401882793,2026-11-28T17:51+00:00,LaLiga,2026-11-28T17:30Z,Elche,Ath Madrid,Ath Madrid,away,5,10,0,,,0,,False
+401882757,2026-12-19T15:14+00:00,LaLiga,2026-12-19T15:15Z,Valencia,Espanol,Valencia,home,5,9,2,"Pepelu (CM-L, titular 4/5, 8 % tiros, 17 % G+A) [MEDIA]; Arnau Martínez (RB, titular 4/5, 4 % tiros, 0 % G+A) [BAJA]",MEDIA,0.144,,False
+401882757,2026-12-19T15:14+00:00,LaLiga,2026-12-19T15:15Z,Valencia,Espanol,Espanol,away,5,5,1,"Alejandro Santiago (RM, titular 5/5, 5 % tiros, 0 % G+A) [BAJA]",BAJA,0.024,,False

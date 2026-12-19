@@ -1,11 +1,13 @@
 # Alertas de alineaciones
 
-Actualizado 2026-11-28 17:51 UTC. Habitual = titular en 4 de sus últimos 5 partidos de liga.
+Actualizado 2026-12-19 15:14 UTC. Habitual = titular en 4 de sus últimos 5 partidos de liga.
 
 > No es una señal de apuesta demostrada. Si falta alguien importante, mira si la cuota de bet365 ya se ha movido; si apuestas, apúntalo en `bitacora.csv` para medir el CLV.
 
 Gravedad: ALTA = portero o peso ofensivo >= 18 % (media de su parte en tiros y en goles+asistencias del equipo en sus últimos 10 partidos); MEDIA >= 8 %; BAJA el resto. Los defensas salen casi siempre BAJA porque su importancia no se ve en tiros ni goles.
 
+- **[MEDIA] Valencia - Espanol** (LaLiga, 2026-12-19 15:15 UTC) — Valencia: faltan Pepelu (CM-L, titular 4/5, 8 % tiros, 17 % G+A) [MEDIA]; Arnau Martínez (RB, titular 4/5, 4 % tiros, 0 % G+A) [BAJA]
+- **[BAJA] Valencia - Espanol** (LaLiga, 2026-12-19 15:15 UTC) — Espanol: faltan Alejandro Santiago (RM, titular 5/5, 5 % tiros, 0 % G+A) [BAJA]
 - **[ALTA] Levante - Santander** (LaLiga, 2026-11-27 20:00 UTC) — Levante: faltan Roger Brugué (RM, titular 5/5, 18 % tiros, 33 % G+A) [ALTA]; Jeremy Toljan (RB, titular 4/5, 3 % tiros, 8 % G+A) [BAJA]; Ifeanyi Ndukwe (CD-L, titular 4/5, 2 % tiros, 8 % G+A) [BAJA]
 - **[ALTA] Osasuna - Malaga** (LaLiga, 2026-11-22 17:30 UTC) — Osasuna: faltan Aitor Fernández (G, titular 4/5) [ALTA]; Abel Bretones (LB, titular 5/5, 2 % tiros, 0 % G+A) [BAJA]
 - **[BAJA] Osasuna - Malaga** (LaLiga, 2026-11-22 17:30 UTC) — Malaga: faltan Rafa Garrido (LB, titular 5/5, 2 % tiros, 12 % G+A) [BAJA]; Daniel Lorenzo (CM-L, titular 4/5, 4 % tiros, 0 % G+A) [BAJA]; Fernando Calero (CD-R, titular 4/5, 1 % tiros, 0 % G+A) [BAJA]; debutan con el equipo: Diego Murillo
