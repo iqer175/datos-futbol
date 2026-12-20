@@ -15,3 +15,5 @@ espn_id,detectado_utc,liga,inicio_utc,local,visitante,equipo,lado,partidos_histo
 401882762,2026-12-19T19:07+00:00,LaLiga,2026-12-19T20:00Z,Barcelona,Sociedad,Sociedad,away,5,7,1,"Carlos Soler (CM-L, titular 4/5, 8 % tiros, 11 % G+A) [MEDIA]",MEDIA,0.092,,False
 401882764,2026-12-20T15:28+00:00,LaLiga,2026-12-20T15:15Z,Celta,Ath Madrid,Celta,home,5,6,1,"Marcos Alonso (CD-L, titular 5/5, 6 % tiros, 0 % G+A) [BAJA]",BAJA,0.031,,False
 401882764,2026-12-20T15:28+00:00,LaLiga,2026-12-20T15:15Z,Celta,Ath Madrid,Ath Madrid,away,5,8,1,"Álex Baena (LM, titular 4/5, 12 % tiros, 30 % G+A) [ALTA]",ALTA,0.212,,False
+401882763,2026-12-20T19:32+00:00,LaLiga,2026-12-20T20:00Z,La Coruna,Real Madrid,La Coruna,home,5,11,2,"Marc Casadó (CM-L, titular 4/5, 0 % tiros, 10 % G+A) [BAJA]; José María Giménez (CD-R, titular 4/5, 4 % tiros, 0 % G+A) [BAJA]",BAJA,0.07,,False
+401882763,2026-12-20T19:32+00:00,LaLiga,2026-12-20T20:00Z,La Coruna,Real Madrid,Real Madrid,away,5,8,2,"Vinícius Júnior (AM-L, titular 4/5, 7 % tiros, 8 % G+A) [BAJA]; Dean Huijsen (CD-L, titular 5/5, 2 % tiros, 4 % G+A) [BAJA]",BAJA,0.102,,False
