@@ -1,11 +1,13 @@
 # Alertas de alineaciones
 
-Actualizado 2026-12-19 19:07 UTC. Habitual = titular en 4 de sus últimos 5 partidos de liga.
+Actualizado 2026-12-20 15:28 UTC. Habitual = titular en 4 de sus últimos 5 partidos de liga.
 
 > No es una señal de apuesta demostrada. Si falta alguien importante, mira si la cuota de bet365 ya se ha movido; si apuestas, apúntalo en `bitacora.csv` para medir el CLV.
 
 Gravedad: ALTA = portero o peso ofensivo >= 18 % (media de su parte en tiros y en goles+asistencias del equipo en sus últimos 10 partidos); MEDIA >= 8 %; BAJA el resto. Los defensas salen casi siempre BAJA porque su importancia no se ve en tiros ni goles.
 
+- **[ALTA] Celta - Ath Madrid** (LaLiga, 2026-12-20 15:15 UTC) — Ath Madrid: faltan Álex Baena (LM, titular 4/5, 12 % tiros, 30 % G+A) [ALTA]
+- **[BAJA] Celta - Ath Madrid** (LaLiga, 2026-12-20 15:15 UTC) — Celta: faltan Marcos Alonso (CD-L, titular 5/5, 6 % tiros, 0 % G+A) [BAJA]
 - **[MEDIA] Barcelona - Sociedad** (LaLiga, 2026-12-19 20:00 UTC) — Sociedad: faltan Carlos Soler (CM-L, titular 4/5, 8 % tiros, 11 % G+A) [MEDIA]
 - **[MEDIA] Valencia - Espanol** (LaLiga, 2026-12-19 15:15 UTC) — Valencia: faltan Pepelu (CM-L, titular 4/5, 8 % tiros, 17 % G+A) [MEDIA]; Arnau Martínez (RB, titular 4/5, 4 % tiros, 0 % G+A) [BAJA]
 - **[BAJA] Valencia - Espanol** (LaLiga, 2026-12-19 15:15 UTC) — Espanol: faltan Alejandro Santiago (RM, titular 5/5, 5 % tiros, 0 % G+A) [BAJA]

@@ -13,3 +13,5 @@ espn_id,detectado_utc,liga,inicio_utc,local,visitante,equipo,lado,partidos_histo
 401882757,2026-12-19T15:14+00:00,LaLiga,2026-12-19T15:15Z,Valencia,Espanol,Espanol,away,5,5,1,"Alejandro Santiago (RM, titular 5/5, 5 % tiros, 0 % G+A) [BAJA]",BAJA,0.024,,False
 401882762,2026-12-19T19:07+00:00,LaLiga,2026-12-19T20:00Z,Barcelona,Sociedad,Barcelona,home,5,6,0,,,0.0,,False
 401882762,2026-12-19T19:07+00:00,LaLiga,2026-12-19T20:00Z,Barcelona,Sociedad,Sociedad,away,5,7,1,"Carlos Soler (CM-L, titular 4/5, 8 % tiros, 11 % G+A) [MEDIA]",MEDIA,0.092,,False
+401882764,2026-12-20T15:28+00:00,LaLiga,2026-12-20T15:15Z,Celta,Ath Madrid,Celta,home,5,6,1,"Marcos Alonso (CD-L, titular 5/5, 6 % tiros, 0 % G+A) [BAJA]",BAJA,0.031,,False
+401882764,2026-12-20T15:28+00:00,LaLiga,2026-12-20T15:15Z,Celta,Ath Madrid,Ath Madrid,away,5,8,1,"Álex Baena (LM, titular 4/5, 12 % tiros, 30 % G+A) [ALTA]",ALTA,0.212,,False
