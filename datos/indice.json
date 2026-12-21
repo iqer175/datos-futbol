@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17T12:43:46+00:00",
+  "generado": "2026-12-21T14:45:07+00:00",
   "ultimo_partido": "2026-12-15",
   "parametros": {
     "half_life_dias": 180.0,
@@ -30,7 +30,7 @@
     "agregados/arbitros.csv": 3.2,
     "agregados/arbitros_factor.csv": 41.9,
     "agregados/asistencias_coef.json": 1.0,
-    "agregados/equipos_argentina.csv": 3.7,
+    "agregados/equipos_argentina.csv": 3.8,
     "agregados/equipos_belgica.csv": 3.2,
     "agregados/equipos_bundesliga.csv": 3.4,
     "agregados/equipos_bundesliga2.csv": 4.2,
