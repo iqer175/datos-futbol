@@ -127948,3 +127948,131 @@ espn_id,equipo_id,equipo,lado,jugador_id,jugador,posicion,titular,entro,salio,go
 401888220,995,Kocaelispor,away,290462,Onur Öztonga,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Super Lig,2026-12-21,0
 401888220,995,Kocaelispor,away,187744,Onurcan Piri,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Super Lig,2026-12-21,0
 401888220,995,Kocaelispor,away,406849,Ege Bilim,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Super Lig,2026-12-21,0
+401880833,304,Mansfield Town,home,124266,Jordan Bow,,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-22,0
+401880833,304,Mansfield Town,home,223980,Harry Lewis,,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-22,0
+401880833,304,Mansfield Town,home,219391,Tyler Roberts,,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-22,13
+401880833,304,Mansfield Town,home,376395,Ollie Taylor,,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-22,0
+401880833,304,Mansfield Town,home,290875,Frazer Blake-Tracy,,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,League One,2026-12-22,29
+401880833,304,Mansfield Town,home,41384,David McGoldrick,,False,True,False,0.0,0.0,2.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-22,12
+401880833,304,Mansfield Town,home,199732,Regan Hendry,,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-22,45
+401880833,304,Mansfield Town,home,223596,Liam Roberts,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,1.0,League One,2026-12-22,90
+401880833,304,Mansfield Town,home,214017,Ryan Sweeney,CD,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,3.0,,1.0,League One,2026-12-22,90
+401880833,304,Mansfield Town,home,190939,Baily Cargill,CD-L,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,0.0,League One,2026-12-22,61
+401880833,304,Mansfield Town,home,164778,Deji Oshilaja,CD-R,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,2.0,,1.0,League One,2026-12-22,90
+401880833,304,Mansfield Town,home,200960,Louis Reed,SW,True,False,False,0.0,0.0,3.0,1.0,0.0,0.0,1.0,,1.0,League One,2026-12-22,90
+401880833,304,Mansfield Town,home,348265,George Abbott,CM-L,True,False,True,1.0,0.0,1.0,1.0,0.0,0.0,0.0,,0.0,League One,2026-12-22,45
+401880833,304,Mansfield Town,home,291432,Jonathan Russell,CM-R,True,False,True,0.0,0.0,2.0,1.0,0.0,0.0,1.0,,1.0,League One,2026-12-22,77
+401880833,304,Mansfield Town,home,158919,Stephen McLaughlin,LM,True,False,True,0.0,0.0,1.0,1.0,0.0,0.0,0.0,,1.0,League One,2026-12-22,78
+401880833,304,Mansfield Town,home,316545,Nathan Moriah-Welsh,RM,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,2.0,,1.0,League One,2026-12-22,90
+401880833,304,Mansfield Town,home,180496,Michael Smith,CF-L,True,False,False,0.0,0.0,1.0,1.0,0.0,0.0,1.0,,1.0,League One,2026-12-22,90
+401880833,304,Mansfield Town,home,98512,Lucas Akins,CF-R,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,1.0,,1.0,League One,2026-12-22,90
+401880833,309,Leyton Orient,away,240587,Nathan Baxter,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,1.0,League One,2026-12-22,90
+401880833,309,Leyton Orient,away,243503,William Forrester,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,League One,2026-12-22,90
+401880833,309,Leyton Orient,away,325536,Alfie Gilchrist,CD-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,League One,2026-12-22,90
+401880833,309,Leyton Orient,away,369482,Somtochukwu Boniface,LB,True,False,False,0.0,0.0,1.0,0.0,1.0,0.0,1.0,,1.0,League One,2026-12-22,90
+401880833,309,Leyton Orient,away,306889,Fin Stevens,RB,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-22,90
+401880833,309,Leyton Orient,away,290873,Armando Dobra,AM,True,False,True,1.0,0.0,2.0,1.0,0.0,0.0,3.0,,1.0,League One,2026-12-22,86
+401880833,309,Leyton Orient,away,286877,Idris El Mizouni,LM,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,4.0,,1.0,League One,2026-12-22,90
+401880833,309,Leyton Orient,away,312247,Alex Gilbert,RM,True,False,False,0.0,1.0,2.0,1.0,0.0,0.0,0.0,,1.0,League One,2026-12-22,90
+401880833,309,Leyton Orient,away,312533,Jaze Kabia,F,True,False,False,0.0,0.0,3.0,2.0,0.0,0.0,0.0,,1.0,League One,2026-12-22,90
+401880833,309,Leyton Orient,away,350633,Yusuf Akhamrich,AM-L,True,False,True,0.0,0.0,2.0,1.0,0.0,0.0,0.0,,1.0,League One,2026-12-22,90
+401880833,309,Leyton Orient,away,127104,Aaron Connolly,AM-R,True,False,True,0.0,0.0,3.0,0.0,0.0,0.0,0.0,,1.0,League One,2026-12-22,90
+401880833,309,Leyton Orient,away,280559,Joseph Olowu,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-22,0
+401880833,309,Leyton Orient,away,308226,Charlie Wellens,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-22,4
+401880833,309,Leyton Orient,away,234701,Sean Clare,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-22,0
+401880833,309,Leyton Orient,away,194113,Demetri Mitchell,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-22,0
+401880833,309,Leyton Orient,away,323086,Jaedon Phillips,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,League One,2026-12-22,0
+401880833,309,Leyton Orient,away,306012,Dane Scarlett,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-22,1
+401880833,309,Leyton Orient,away,276660,Rarmani Edmonds-Green,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,League One,2026-12-22,1
+401885363,2994,Braga,home,340560,Bernardo,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,2.0,Liga Portugal,2026-12-22,90
+401885363,2994,Braga,home,338057,Adrian Bajrami,CD-L,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,2.0,Liga Portugal,2026-12-22,90
+401885363,2994,Braga,home,310231,Sergio Barcia,CD-R,True,False,False,0.0,0.0,2.0,0.0,0.0,0.0,1.0,,2.0,Liga Portugal,2026-12-22,90
+401885363,2994,Braga,home,352651,Diogo Travassos,LB,True,False,False,0.0,0.0,3.0,2.0,0.0,0.0,0.0,,2.0,Liga Portugal,2026-12-22,90
+401885363,2994,Braga,home,265984,Víctor Gómez,RB,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,2.0,,2.0,Liga Portugal,2026-12-22,90
+401885363,2994,Braga,home,184423,Ricardo Horta,AM,True,False,False,1.0,0.0,2.0,2.0,0.0,0.0,0.0,,2.0,Liga Portugal,2026-12-22,90
+401885363,2994,Braga,home,326029,Gorby,LM,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Liga Portugal,2026-12-22,78
+401885363,2994,Braga,home,50959,João Moutinho,RM,True,False,True,0.0,1.0,0.0,0.0,0.0,0.0,1.0,,1.0,Liga Portugal,2026-12-22,88
+401885363,2994,Braga,home,285434,Fran Navarro,F,True,False,True,0.0,0.0,3.0,0.0,0.0,0.0,2.0,,1.0,Liga Portugal,2026-12-22,78
+401885363,2994,Braga,home,303808,Pau Víctor,AM-L,True,False,True,1.0,0.0,5.0,2.0,1.0,0.0,2.0,,1.0,Liga Portugal,2026-12-22,78
+401885363,2994,Braga,home,297080,Gabriel Silva,AM-R,True,False,True,1.0,0.0,4.0,2.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-22,71
+401885363,2994,Braga,home,328795,Demir Ege Tiknaz,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-22,2
+401885363,2994,Braga,home,250906,Vítor Carvalho,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885363,2994,Braga,home,398386,Diego Rodrigues,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-22,12
+401885363,2994,Braga,home,301417,Bright Arrey-Mbi,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885363,2994,Braga,home,343969,Denis Huseinbasic,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885363,2994,Braga,home,3113464,Flinto Augusto Patrão Da Costa,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885363,2994,Braga,home,370134,João Carvalho,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Liga Portugal,2026-12-22,0
+401885363,2994,Braga,home,347459,Mario Dorgeles,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-22,12
+401885363,2994,Braga,home,422037,Afonso Sousa,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885363,2994,Braga,home,364204,Jovan Milosevic,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Liga Portugal,2026-12-22,12
+401885363,2994,Braga,home,98573,Gabri Martínez,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-22,19
+401885363,2994,Braga,home,151272,Tiago Sá,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Liga Portugal,2026-12-22,0
+401885363,21607,Académico de Viseu,away,286700,Ewerton,G,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,1.0,5.0,3.0,Liga Portugal,2026-12-22,90
+401885363,21607,Académico de Viseu,away,278901,Niklaos Michelis,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,3.0,Liga Portugal,2026-12-22,90
+401885363,21607,Académico de Viseu,away,303126,Anthony Correia,CD-R,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,Liga Portugal,2026-12-22,88
+401885363,21607,Académico de Viseu,away,411414,Gu Costa,LB,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,3.0,Liga Portugal,2026-12-22,90
+401885363,21607,Académico de Viseu,away,344846,Tomás Domingos,RB,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,2.0,Liga Portugal,2026-12-22,88
+401885363,21607,Académico de Viseu,away,321256,Soufiane Messeguem,AM,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,3.0,Liga Portugal,2026-12-22,90
+401885363,21607,Académico de Viseu,away,351479,André Ceitil,LM,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,4.0,,3.0,Liga Portugal,2026-12-22,90
+401885363,21607,Académico de Viseu,away,233987,Cihan Kahraman,RM,True,False,True,0.0,1.0,3.0,1.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-22,72
+401885363,21607,Académico de Viseu,away,270648,André Clóvis,F,True,False,False,1.0,0.0,1.0,1.0,0.0,0.0,0.0,,3.0,Liga Portugal,2026-12-22,90
+401885363,21607,Académico de Viseu,away,350718,Álvaro Zamora,AM-L,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Liga Portugal,2026-12-22,56
+401885363,21607,Académico de Viseu,away,384207,João Guilherme,AM-R,True,False,True,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Liga Portugal,2026-12-22,72
+401885363,21607,Académico de Viseu,away,351547,Pedro Barcelos,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885363,21607,Académico de Viseu,away,5338680,António David Ribeiro Nunes,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885363,21607,Académico de Viseu,away,416642,Alejandro Mestanza,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,Liga Portugal,2026-12-22,18
+401885363,21607,Académico de Viseu,away,297367,Nils Mortimer,SUB,False,True,False,1.0,0.0,1.0,1.0,0.0,0.0,0.0,,2.0,Liga Portugal,2026-12-22,34
+401885363,21607,Académico de Viseu,away,262096,Marcos Lavín,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Liga Portugal,2026-12-22,0
+401885363,21607,Académico de Viseu,away,5338681,Guilherme Neves Cardoso,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885363,21607,Académico de Viseu,away,358463,Paulinho,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-22,2
+401885363,21607,Académico de Viseu,away,356065,Andro Babic,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885363,21607,Académico de Viseu,away,286966,Robinho,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-22,2
+401885363,21607,Académico de Viseu,away,282669,Valery Fernández,SUB,False,True,False,0.0,1.0,0.0,0.0,0.0,0.0,0.0,,2.0,Liga Portugal,2026-12-22,18
+401885363,21607,Académico de Viseu,away,212327,Juan Soriano,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Liga Portugal,2026-12-22,0
+401885363,21607,Académico de Viseu,away,411406,Lorougnon Gohi,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885358,2250,Sporting CP,home,332352,Kaique,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,3.0,1.0,Liga Portugal,2026-12-22,90
+401885358,2250,Sporting CP,home,304106,Gonçalo Inácio,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,1.0,,1.0,Liga Portugal,2026-12-22,90
+401885358,2250,Sporting CP,home,398054,Eduardo Felicíssimo,CD-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-22,90
+401885358,2250,Sporting CP,home,414124,Salvador Blopa,LB,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,2.0,,1.0,Liga Portugal,2026-12-22,90
+401885358,2250,Sporting CP,home,333209,Iván Fresneda,RB,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-22,90
+401885358,2250,Sporting CP,home,287494,Rodrigo Zalazar,AM,True,False,True,1.0,1.0,2.0,2.0,0.0,0.0,1.0,,1.0,Liga Portugal,2026-12-22,79
+401885358,2250,Sporting CP,home,355408,Silas Andersen,LM,True,False,True,0.0,0.0,0.0,0.0,1.0,0.0,3.0,,1.0,Liga Portugal,2026-12-22,71
+401885358,2250,Sporting CP,home,331426,Sergi Altimira,RM,True,False,False,0.0,0.0,1.0,0.0,0.0,0.0,4.0,,1.0,Liga Portugal,2026-12-22,90
+401885358,2250,Sporting CP,home,272722,Luis Suárez,F,True,False,True,0.0,1.0,6.0,2.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-22,71
+401885358,2250,Sporting CP,home,414123,Flávio Gonçalves,AM-L,True,False,True,0.0,0.0,3.0,1.0,1.0,0.0,1.0,,1.0,Liga Portugal,2026-12-22,79
+401885358,2250,Sporting CP,home,361429,Luis Guilherme,AM-R,True,False,True,1.0,1.0,2.0,1.0,0.0,0.0,0.0,,1.0,Liga Portugal,2026-12-22,90
+401885358,2250,Sporting CP,home,373759,Jesse Derry,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885358,2250,Sporting CP,home,314473,Zeno Debast,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885358,2250,Sporting CP,home,307930,Pedro Lima,SUB,False,True,False,0.0,0.0,2.0,0.0,0.0,0.0,2.0,,0.0,Liga Portugal,2026-12-22,11
+401885358,2250,Sporting CP,home,296969,Geny Catamo,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,1
+401885358,2250,Sporting CP,home,290590,Eduardo Quaresma,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885358,2250,Sporting CP,home,177898,Rui Silva,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Liga Portugal,2026-12-22,0
+401885358,2250,Sporting CP,home,300514,Georgios Vagiannidis,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885358,2250,Sporting CP,home,328535,Nestory Irankunda,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885358,2250,Sporting CP,home,266318,Fotis Ioannidis,SUB,False,True,False,1.0,0.0,1.0,1.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,19
+401885358,2250,Sporting CP,home,392622,João Simões,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,11
+401885358,2250,Sporting CP,home,105237,Ibrahima Ba,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885358,2250,Sporting CP,home,386592,Issa Doumbia,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,19
+401885358,12216,Estoril,away,309597,Martin Turk,G,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.0,3.0,Liga Portugal,2026-12-22,90
+401885358,12216,Estoril,away,238901,Ferro,CD,True,False,False,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,3.0,Liga Portugal,2026-12-22,90
+401885358,12216,Estoril,away,365953,Samuel Amissah,CD-L,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,3.0,Liga Portugal,2026-12-22,90
+401885358,12216,Estoril,away,316645,Stelios Andreou,CD-R,True,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,3.0,Liga Portugal,2026-12-22,90
+401885358,12216,Estoril,away,325330,Axel Camblan,LB,True,False,True,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,1.0,Liga Portugal,2026-12-22,60
+401885358,12216,Estoril,away,290047,Ricard Sánchez,RB,True,False,True,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,3.0,Liga Portugal,2026-12-22,79
+401885358,12216,Estoril,away,294295,Antef Tsoungui,CM-L,True,False,True,0.0,0.0,0.0,0.0,1.0,0.0,1.0,,1.0,Liga Portugal,2026-12-22,60
+401885358,12216,Estoril,away,243734,Jordan Holsgrove,CM-R,True,False,True,0.0,0.0,0.0,0.0,1.0,0.0,0.0,,3.0,Liga Portugal,2026-12-22,84
+401885358,12216,Estoril,away,185343,João Carvalho,LM,True,False,False,0.0,1.0,2.0,1.0,0.0,0.0,0.0,,3.0,Liga Portugal,2026-12-22,90
+401885358,12216,Estoril,away,245913,Rafik Guitane,RM,True,False,True,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,3.0,Liga Portugal,2026-12-22,79
+401885358,12216,Estoril,away,272488,Yanis Begraoui,F,True,False,False,1.0,0.0,3.0,2.0,0.0,0.0,0.0,,3.0,Liga Portugal,2026-12-22,90
+401885358,12216,Estoril,away,401300,Tiago Parente,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885358,12216,Estoril,away,141624,Joel Robles,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,Liga Portugal,2026-12-22,0
+401885358,12216,Estoril,away,419290,Jan Montes,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885358,12216,Estoril,away,364182,Nail Omerovic,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885358,12216,Estoril,away,332827,Milan Robin,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,2.0,Liga Portugal,2026-12-22,30
+401885358,12216,Estoril,away,5336518,Kelian Baruti Liamba,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885358,12216,Estoril,away,365812,Peixinho,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,11
+401885358,12216,Estoril,away,361726,Tiago Brito,SUB,False,True,False,0.0,0.0,1.0,1.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,6
+401885358,12216,Estoril,away,393124,Luís Gomes,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
+401885358,12216,Estoril,away,373605,Pedro Carvalho,SUB,False,True,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,11
+401885358,12216,Estoril,away,323837,Fernando Medrano,SUB,False,True,False,0.0,0.0,1.0,0.0,0.0,0.0,0.0,,2.0,Liga Portugal,2026-12-22,30
+401885358,12216,Estoril,away,297364,Xavier Sintes,SUB,False,False,False,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,Liga Portugal,2026-12-22,0
