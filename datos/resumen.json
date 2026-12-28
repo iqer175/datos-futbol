@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-24T13:35:12+00:00",
-  "partidos_totales": 38298,
+  "actualizado": "2026-12-28T16:00:41+00:00",
+  "partidos_totales": 38291,
   "equipos_activos": 383,
   "temporadas_descargadas": 6,
   "ultimo_partido": "2026-12-22",
@@ -58,7 +58,7 @@
       "ultimo": "2026-12-21"
     },
     "Primera Division": {
-      "partidos": 3302,
+      "partidos": 3295,
       "ultimo": "2026-12-12"
     },
     "Scottish Premiership": {

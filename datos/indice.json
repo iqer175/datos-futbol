@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T13:35:17+00:00",
+  "generado": "2026-12-28T16:00:48+00:00",
   "ultimo_partido": "2026-12-22",
   "parametros": {
     "half_life_dias": 180.0,
@@ -49,7 +49,7 @@
     "agregados/equipos_serieb.csv": 5.4,
     "agregados/equipos_turquia.csv": 3.9,
     "agregados/goleadores_coef.json": 1.0,
-    "agregados/ligas.csv": 9.1,
+    "agregados/ligas.csv": 9.0,
     "agregados/stats_equipo_coef.json": 8.5,
     "agregados/titular_tabla.json": 0.5,
     "h2h/argentina.csv": 34.6,
