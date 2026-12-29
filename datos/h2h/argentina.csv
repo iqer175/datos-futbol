@@ -206,9 +206,9 @@ Boca Juniors,Velez Sarsfield,8,2.5,0.38,0.5,Boc1-0Vel;Vel1-2Boc;Boc1-0Vel;Vel2-1
 Dep. Riestra,Estudiantes L.P.,3,1.67,0.0,0.0,Est2-0Dep;Est1-0Dep;Dep2-0Est
 River Plate,Tigre,6,2.67,0.5,0.67,Tig1-1Riv;Tig0-1Riv;Riv3-1Tig;Riv1-4Tig;Tig1-0Riv
 Atl. Tucuman,Sarmiento Junin,10,2.9,0.7,0.5,Atl1-0Sar;Atl5-0Sar;Sar2-2Atl;Sar2-1Atl;Atl1-2Sar
-Aldosivi,Rosario Central,7,2.0,0.43,0.57,Ros1-2Ald;Ald1-0Ros;Ald2-1Ros;Ald1-1Ros;Ros2-1Ald
+Aldosivi,Rosario Central,6,2.17,0.5,0.67,Ros1-2Ald;Ald1-0Ros;Ald2-1Ros;Ald1-1Ros;Ros2-1Ald
 Belgrano,Tigre,8,1.75,0.25,0.38,Tig1-1Bel;Tig0-0Bel;Bel0-0Tig;Bel1-1Tig;Tig0-0Bel
-Lanus,Union de Santa Fe,10,2.6,0.5,0.7,Uni0-0Lan;Lan2-2Uni;Lan1-1Uni;Lan2-1Uni;Uni2-1Lan
+Lanus,Union de Santa Fe,9,2.67,0.56,0.78,Uni0-0Lan;Lan2-2Uni;Lan1-1Uni;Lan2-1Uni;Uni2-1Lan
 Boca Juniors,Estudiantes L.P.,12,1.75,0.25,0.42,Est1-1Boc;Boc2-0Est;Est1-2Boc;Est2-1Boc;Boc1-0Est
 Atl. Tucuman,Huracan,9,2.0,0.22,0.33,Atl0-2Hur;Hur4-0Atl;Atl4-2Hur;Atl1-1Hur;Hur0-0Atl
 Central Cordoba,San Lorenzo,10,1.5,0.2,0.1,Cen0-0San;Cen0-1San;Cen2-1San;San1-0Cen;Cen1-0San
@@ -292,7 +292,7 @@ Belgrano,Boca Juniors,6,3.83,0.67,0.67,Bel4-3Boc;Boc3-2Bel;Bel2-0Boc;Bel1-3Boc;B
 Argentinos Jrs,Newells Old Boys,7,1.71,0.43,0.14,New1-0Arg;New0-0Arg;Arg3-0New;New0-0Arg;Arg3-1New
 Belgrano,Estudiantes L.P.,6,2.5,0.5,0.5,Bel2-1Est;Est1-0Bel;Bel2-2Est;Est0-1Bel;Bel1-1Est
 Rosario Central,Velez Sarsfield,10,2.0,0.4,0.4,Ros1-1Vel;Vel1-0Ros;Ros3-0Vel;Ros2-1Vel;Vel1-2Ros
-Gimnasia L.P.,Talleres Cordoba,11,3.09,0.73,0.55,Gim0-3Tal;Tal0-1Gim;Gim0-1Tal;Tal2-0Gim;Gim1-2Tal
+Gimnasia L.P.,Talleres Cordoba,10,3.0,0.7,0.5,Gim0-3Tal;Tal0-1Gim;Gim0-1Tal;Tal2-0Gim;Gim1-2Tal
 Argentinos Jrs,Defensa y Justicia,8,2.75,0.62,0.62,Arg3-1Def;Arg2-1Def;Def2-1Arg;Arg4-1Def;Def1-0Arg
 Newells Old Boys,Tigre,7,2.0,0.14,0.29,Tig0-2New;New1-0Tig;New1-0Tig;Tig0-2New;New1-1Tig
 Barracas Central,Estudiantes L.P.,7,4.0,0.71,0.86,Est5-2Bar;Est3-0Bar;Bar1-1Est;Bar2-1Est;Est1-1Bar

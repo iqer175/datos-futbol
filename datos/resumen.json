@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-28T16:00:41+00:00",
-  "partidos_totales": 38291,
+  "actualizado": "2026-12-29T14:48:53+00:00",
+  "partidos_totales": 38362,
   "equipos_activos": 383,
   "temporadas_descargadas": 6,
-  "ultimo_partido": "2026-12-22",
+  "ultimo_partido": "2026-12-28",
   "cobertura": {
     "2. Bundesliga": {
       "partidos": 1674,
@@ -14,16 +14,16 @@
       "ultimo": "2026-12-20"
     },
     "Championship": {
-      "partidos": 3024,
-      "ultimo": "2026-12-19"
+      "partidos": 3036,
+      "ultimo": "2026-12-26"
     },
     "Eredivisie": {
       "partidos": 1681,
       "ultimo": "2026-12-20"
     },
     "Jupiler Pro League": {
-      "partidos": 1682,
-      "ultimo": "2026-12-20"
+      "partidos": 1691,
+      "ultimo": "2026-12-27"
     },
     "LaLiga": {
       "partidos": 2072,
@@ -34,16 +34,16 @@
       "ultimo": "2026-12-21"
     },
     "League One": {
-      "partidos": 2992,
-      "ultimo": "2026-12-22"
+      "partidos": 3004,
+      "ultimo": "2026-12-26"
     },
     "League Two": {
-      "partidos": 2998,
-      "ultimo": "2026-12-20"
+      "partidos": 3010,
+      "ultimo": "2026-12-26"
     },
     "Liga Portugal": {
-      "partidos": 1664,
-      "ultimo": "2026-12-22"
+      "partidos": 1668,
+      "ultimo": "2026-12-28"
     },
     "Ligue 1": {
       "partidos": 1804,
@@ -54,24 +54,24 @@
       "ultimo": "2026-12-14"
     },
     "Premier League": {
-      "partidos": 2060,
-      "ultimo": "2026-12-21"
+      "partidos": 2070,
+      "ultimo": "2026-12-27"
     },
     "Primera Division": {
-      "partidos": 3295,
+      "partidos": 3291,
       "ultimo": "2026-12-12"
     },
     "Scottish Premiership": {
-      "partidos": 1251,
-      "ultimo": "2026-12-20"
+      "partidos": 1257,
+      "ultimo": "2026-12-27"
     },
     "Serie A": {
       "partidos": 2060,
       "ultimo": "2026-12-20"
     },
     "Serie B": {
-      "partidos": 2080,
-      "ultimo": "2026-12-20"
+      "partidos": 2090,
+      "ultimo": "2026-12-27"
     },
     "Super Lig": {
       "partidos": 1894,
