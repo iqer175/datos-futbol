@@ -1,7 +1,7 @@
 Variante congelada O/U xG  (alpha=0.0, w_motor=0.2, congelada 2026-11-04)
-Partidos evaluados desde 2026-11-04: 1098
-log-loss  mezcla 0.6686   apertura 0.6679   motor_xg solo 0.6759
-diferencia mezcla - apertura +0.0007  IC95 [-0.0004, +0.0016]
-diagnostico: pendiente del movimiento de linea hacia la mezcla +0.18 (correlacion +0.064, n=1098)
+Partidos evaluados desde 2026-11-04: 1153
+log-loss  mezcla 0.6678   apertura 0.6671   motor_xg solo 0.6751
+diferencia mezcla - apertura +0.0007  IC95 [-0.0003, +0.0015]
+diagnostico: pendiente del movimiento de linea hacia la mezcla +0.20 (correlacion +0.071, n=1153)
 apuestas hipoteticas (valor > 0 %): 8, demasiado pocas
 ESTADO: DESCARTADA: la mezcla no mejora a la apertura
